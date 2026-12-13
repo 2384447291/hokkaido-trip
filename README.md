@@ -1,0 +1,55 @@
+# 北海道五日自由行
+
+**2026 年 12 月 31 日至 2027 年 1 月 4 日**　·　3 人　·　札幌连住 4 晚
+
+[网页版行程](https://2384447291.github.io/hokkaido-trip/)　·　[查看原版六页 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[酒店][stay]　·　[酒店地图][hotelmap]
+
+点日期查看当天时间表、实景照片、地图和预约入口。日本时间比深圳、香港快 1 小时。
+
+| 日期 | 路线 | 主要安排 |
+|---|---|---|
+| [D1　12 月 31 日 · 周四](day-01.md) | 深圳 → 香港 → 新千岁 → 札幌 | 汤咖喱、红砖楼、电视塔和钟楼倒数 |
+| [D2　1 月 1 日 · 周五](day-02.md) | 札幌市区与南北郊 | 北海道神宫、头大佛、泷野瀑布、莫埃来沼和成吉思汗烤肉 |
+| [D3　1 月 2 日 · 周六](day-03.md) | 札幌 → 小樽 → 札幌 | 老街、天狗山日落、蓝色运河、JR 塔和夜间水族馆 |
+| [D4　1 月 3 日 · 周日](day-04.md) | 札幌 → 旭川 → 旭岳 → 札幌 | 火山雪景、藻岩山夜景和薄野汤香乡 |
+| [D5　1 月 4 日 · 周一](day-05.md) | 札幌 → 新千岁 → 香港 → 深圳 | 友都八喜、东急 GU 和优衣库、机场退税与免税店 |
+
+## 预订清单
+
+确认后把对应的 `[ ]` 改成 `[x]`。本仓库公开，勿填写姓名、证件号码、订单号、验证码或支付信息。
+
+- [ ] [香港往返新千岁直飞][air]，确认行李额度和深港接送
+- [ ] [Hotel Tokeidai 禁烟三人房][stay]，12 月 31 日入住，1 月 4 日退房
+- [ ] [札幌・富良野区域四日券][pass]，12 月 31 日至 1 月 3 日使用
+- [ ] 1 月 1 日 [札幌 MK 包车][mk]，10:30 至 16:30
+- [ ] 1 月 1 日 17:30 [札幌啤酒园白杨馆][bbq]，3 位
+- [ ] 1 月 3 日 [JR 指定席][jr]，去程 Lilac 3 号，回程 Lilac 34 号
+- [ ] 1 月 4 日 [确认机场快车运行][airport]，带齐护照、退税凭证及商品，先完成海关确认再托运
+
+## 费用预算
+
+金额均为人民币，个人购物另计。机酒根据 2026 年 12 月 13 日 Trip.com 查询结果填写，实际付款后可更新最后一列。
+
+| 项目 | 每人预算 | 三人预算 | 三人实付 |
+|---|---:|---:|---:|
+| 香港往返直飞机票 | 5,207 | 15,621 | 待填 |
+| 酒店四晚 | 1,401 | 4,203 | 待填 |
+| 交通与元旦包车 | 1,900 | 5,700 | 待填 |
+| 餐饮 | 1,200 | 3,600 | 待填 |
+| 门票、温泉和余量 | 692 | 2,076 | 待填 |
+| **全程** | **10,400** | **31,200** | 待填 |
+
+## 一起修改
+
+打开当天文件，点击铅笔图标编辑表格，预览后点 **Commit changes** 提交。其他人刷新后就能看到更新。分开编辑不同日期，可以减少同时修改同一段文字时的冲突。
+
+日程以每天的 Markdown 文件为准，预算和预订进度统一改在本页。PDF 和配图保留初始版本，不会自动更新。
+
+[air]: <https://hk.trip.com/flights/showfarefirst?dcity=hkg&acity=spk&ddate=2026-12-31&rdate=2027-01-04&triptype=rt&class=y&quantity=3&curr=CNY>
+[stay]: <https://hk.trip.com/hotels/sapporo-hotel-detail-17508172/hotel-tokeidai/?checkin=2026-12-31&checkout=2027-01-04&adult=3&crn=1&curr=CNY>
+[hotelmap]: <https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35>
+[pass]: <https://www.jrhokkaido.co.jp/global/cn/ticket/railpass/>
+[mk]: <https://www.mk-group.co.jp/sapporo/hire/order>
+[bbq]: <https://sapporo-bier-garten.jp/reserve/>
+[jr]: <https://www.eki-net.com/zh-CHS/jreast-train-reservation/Top/Index>
+[airport]: <https://www.jrhokkaido.co.jp/airport/>
