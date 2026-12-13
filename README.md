@@ -2,7 +2,7 @@
 
 **2026 年 12 月 31 日至 2027 年 1 月 4 日**　·　3 人　·　札幌连住 4 晚
 
-[手机网页版](https://hokkaido-snowdays-27.navy-frog-5452.chatgpt.site/)　·　[从第 1 天开始](day-01.md)　·　[查看六页 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[酒店][stay]　·　[酒店地图][hotelmap]
+[手机网页版](https://hokkaido-snowdays-27.navy-frog-5452.chatgpt.site/)　·　[从第 1 天开始](day-01.md)　·　[查看六页 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[双床房][stay]　·　[单人房][single]　·　[酒店地图][hotelmap]
 
 点日期查看当天时间表、实景照片、地图和预约入口。日本时间比深圳、香港快 1 小时。
 
@@ -19,7 +19,8 @@
 确认后把对应的 `[ ]` 改成 `[x]`。本仓库公开，勿填写姓名、证件号码、订单号、验证码或支付信息。
 
 - [ ] [香港往返新千岁直飞][air]，确认行李额度和深港接送
-- [ ] [Hotel Tokeidai 禁烟三人房][stay]，12 月 31 日入住，1 月 4 日退房
+- [ ] [Hotel Tokeidai 禁烟标准双床房][stay]，2 人四晚 2,446 元
+- [ ] [Hotel Tokeidai 禁烟标准单人房][single]，1 人四晚 1,464 元
 - [ ] [札幌・富良野区域四日券][pass]，12 月 31 日至 1 月 3 日使用
 - [ ] 1 月 1 日 [札幌 MK 包车][mk]，10:30 至 16:30
 - [ ] 1 月 1 日 17:30 [札幌啤酒园白杨馆][bbq]，3 位
@@ -33,11 +34,11 @@
 | 项目 | 每人预算 | 三人预算 | 三人实付 |
 |---|---:|---:|---:|
 | 香港往返直飞机票 | 5,207 | 15,621 | 待填 |
-| 酒店四晚 | 1,401 | 4,203 | 待填 |
+| 酒店四晚 | 1,303.33 | 3,910 | 待填 |
 | 交通与元旦包车 | 1,900 | 5,700 | 待填 |
 | 餐饮 | 1,200 | 3,600 | 待填 |
 | 门票、温泉和余量 | 692 | 2,076 | 待填 |
-| **全程** | **10,400** | **31,200** | 待填 |
+| **全程** | **10,302.33** | **30,907** | 待填 |
 
 ## 一起修改
 
@@ -46,10 +47,12 @@
 日程以每天的 Markdown 文件为准，预算和预订进度统一改在本页。网页刷新会尝试读取最新表格，PDF 和配图需单独更新。
 
 [air]: <https://hk.trip.com/flights/showfarefirst?dcity=hkg&acity=spk&ddate=2026-12-31&rdate=2027-01-04&triptype=rt&class=y&quantity=3&curr=CNY>
-[stay]: <https://hk.trip.com/hotels/sapporo-hotel-detail-17508172/hotel-tokeidai/?checkin=2026-12-31&checkout=2027-01-04&adult=3&crn=1&curr=CNY>
+[stay]: <https://hk.trip.com/hotels/sapporo-hotel-detail-17508172/hotel-tokeidai/?checkin=2026-12-31&checkout=2027-01-04&adult=2&crn=1&curr=CNY>
 [hotelmap]: <https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35>
 [pass]: <https://www.jrhokkaido.co.jp/global/cn/ticket/railpass/>
 [mk]: <https://www.mk-group.co.jp/sapporo/hire/order>
 [bbq]: <https://sapporo-bier-garten.jp/reserve/>
 [jr]: <https://www.eki-net.com/zh-CHS/jreast-train-reservation/Top/Index>
 [airport]: <https://www.jrhokkaido.co.jp/airport/>
+
+[single]: <https://hk.trip.com/hotels/sapporo-hotel-detail-17508172/hotel-tokeidai/?checkin=2026-12-31&checkout=2027-01-04&adult=1&crn=1&curr=CNY>
