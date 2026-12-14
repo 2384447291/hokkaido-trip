@@ -4,17 +4,17 @@
 
 **1 月 1 日 · 周五**　札幌 → 泷野 → 札幌
 
-元旦必去圆山的北海道神宫正宫。早上从 Hotel Tokeidai 步行 1.3 公里去市区顿宫初拜。下午从动物园走到正宫，15:30–16:40 留给排队和参拜。
+元旦只安排一处神社，圆山的北海道神宫正宫。早上自由活动，08:10 从 Hotel Tokeidai 去大通站。下午按初诣分流步行，15:30–16:40 留给排队和参拜。
 
-![北海道神宫顿宫、头大佛殿、泷野瀑布、圆山动物园、北海道神宫正宫、啤酒博物馆](day-02-photos.jpg)
+![头大佛殿、泷野瀑布、圆山动物园、北海道神宫正宫、啤酒博物馆](day-02-photos.jpg)
 
 ## 当天安排
 
 | 当地时间 | 地点与活动 | 怎么走、看什么 |
 |---|---|---|
-| 07:25 – 07:50 | [酒店 → 顿宫][stop-01] | 带饭团和热饮，向东过创成川，步行约 1.3 公里。 |
-| 07:50 – 08:10 | [北海道神宫顿宫][stop-02] | 在酒店附近的市区顿宫初拜，看看石狛犬。08:10 走，如排队太久就把初拜留给下午的正宫。 |
-| 08:10 – 08:55 | [大通 → 真驹内站][stop-03] | 步行约 1 公里到大通，买假日地铁一日券约 22 元。乘南北线到终点，出站找 2 号站台。 |
+| 07:25 – 08:10 | [早餐、自由活动][stop-01] | 在酒店附近吃早餐，买好饭团和热饮。早上自由安排，08:10 回酒店门口集合。 |
+| 08:10 – 08:25 | [酒店 → 大通站][stop-02] | 从酒店旁 3 号口进地下通道，向南约 500 米到大通站，找南北线。 |
+| 08:25 – 08:55 | [大通 → 真驹内站][stop-03] | 买假日地铁一日券约 22 元。绿线南北线往真驹内，坐到终点，出站找巴士 2 号站台。 |
 | 08:55 – 09:40 | [真108 → 头大佛前][stop-04] | 08:55 开始排队，09:15 乘真108 到「頭大仏前」。08:45 的真106 元旦停开。 |
 | 09:40 – 10:30 | [头大佛殿][stop-05] | 先看雪丘，10:00 开门后穿隧道，从圆形天井仰望佛像。门票约 42 元。 |
 | 10:30 – 11:06 | [摩艾石像、滝野峠][stop-06] | 沿开放道路经摩艾石像步行约 600 米到正门，10:55 前找好往公园方向的站牌。 |
@@ -36,60 +36,58 @@
 
 距离与耗时为规划估算，候车、排队和停留另计。点每段查 Google 地图，缆车点开查官网。
 
-1. [酒店 → 北海道神宫顿宫][route-1]　**步行 · 约 1.3 公里 · 20–25 分钟**  
-   从北 2 条向东，过创成川后往南走到南 2 条东 3 丁目。导航选「北海道神宮頓宮」。
-2. [顿宫 → 大通站][route-2]　**步行 · 约 1 公里 · 15–20 分钟**  
-   向北到「バスセンター前」6 号口，沿地下通道向西到大通，找绿色南北线 N07。
-3. [大通站 → 真驹内站][route-3]　**南北线 · 约 8.8 公里 · 16–18 分钟**  
+1. [酒店 → 大通站][route-1]　**步行 · 约 500 米 · 10–15 分钟**  
+   从酒店旁「チ・カ・ホ」3 号口进地下通道，往南跟「大通駅・南北線」指示走。
+2. [大通站 → 真驹内站][route-2]　**南北线 · 约 8.8 公里 · 16–18 分钟**  
    大通 N07 买假日地铁日券，坐到终点真驹内 N16。08:55 前去 2 号站台排队。
-4. [真驹内站 → 头大佛前][route-4]　**真108 巴士 · 约 11 公里 · 25 分钟**  
+3. [真驹内站 → 头大佛前][route-3]　**真108 巴士 · 约 11 公里 · 25 分钟**  
    09:15 从 2 号站台坐真108 到终点「頭大仏前」。游客不能乘墓参巴士。
-5. [头大佛 → 摩艾 → 滝野峠][route-5]　**步行 · 约 600 米 · 15–25 分钟**  
+4. [头大佛 → 摩艾 → 滝野峠][route-4]　**步行 · 约 600 米 · 15–25 分钟**  
    10:30 离开。沿开放道路经摩艾像到正门，找往「滝野すずらん公園」方向的站牌。留足看路和过街时间。
-6. [滝野峠 → 溪流口][route-6]　**真106 巴士 · 约 2.5 公里 · 5 分钟**  
+5. [滝野峠 → 溪流口][route-5]　**真106 巴士 · 约 2.5 公里 · 5 分钟**  
    11:06 上普通车，到「すずらん公園渓流口」下。11:12 的直行106 不停本站。
-7. [溪流口 ↔ 泷野瀑布][route-7]　**往返步行 · 约 2 公里 · 约 60 分钟**  
+6. [溪流口 ↔ 泷野瀑布][route-6]　**往返步行 · 约 2 公里 · 约 60 分钟**  
    先找回程站，问公园案内所「カワガラスコース」是否开放，跟「アシリベツの滝」指示走。11:40 折返，租雪鞋要另留时间。
-8. [溪流口 → 真驹内站][route-8]　**真106 巴士 · 约 12.4 公里 · 27 分钟**  
+7. [溪流口 → 真驹内站][route-7]　**真106 巴士 · 约 12.4 公里 · 27 分钟**  
    12:20 回到往真驹内站的站牌，12:33 上车。错过坐 13:33，跳过动物园，从圆山公园站直奔正宫。
-9. [真驹内站 → 大通站][route-9]　**南北线 · 约 8.8 公里 · 16–18 分钟**  
+8. [真驹内站 → 大通站][route-8]　**南北线 · 约 8.8 公里 · 16–18 分钟**  
    N16 往麻生，到大通 N07，站内跟橙色东西线 T09 标识。
-10. [大通站 → 圆山公园站][route-10]　**东西线 · 约 2.8 公里 · 5–6 分钟**  
+9. [大通站 → 圆山公园站][route-9]　**东西线 · 约 2.8 公里 · 5–6 分钟**  
    大通 T09 坐往「宮の沢」方向，坐 3 站到「円山公園」T06，从 3 号口出。
-11. [圆山公园站 → 动物园][route-11]　**步行 · 约 1.2 公里 · 20–25 分钟**  
+10. [圆山公园站 → 动物园][route-10]　**步行 · 约 1.2 公里 · 20–25 分钟**  
    3 号口出，沿「円山動物園」路标走到正门。若 14:15 还未到园或参拜队伍很长，跳过动物园，按现场蓝箭头去第二鸟居。
-12. [动物园 → 正宫表参道][route-12]　**步行 · 约 1 公里起 · 25–35 分钟**  
+11. [动物园 → 正宫表参道][route-11]　**步行 · 约 1 公里起 · 25–35 分钟**  
    14:55 从动物园正门出发，经第三鸟居，按蓝箭头绕至第二鸟居，再走表参道。元旦以现场分流为准，勿从出口逆行。
-13. [正宫 → 圆山公园站][route-13]　**步行 · 约 1.1 公里起 · 20–30 分钟**  
+12. [正宫 → 圆山公园站][route-12]　**步行 · 约 1.1 公里起 · 20–30 分钟**  
    参拜后按红箭头由冠木门出，沿摊位往公园口鸟居方向走，再回到地铁站。16:40 为预计离开时间。
-14. [圆山公园 → 东区役所前][route-14]　**地铁换乘 · 约 5.6 公里 · 18–25 分钟**  
+13. [圆山公园 → 东区役所前][route-13]　**地铁换乘 · 约 5.6 公里 · 18–25 分钟**  
    东西线 T06 往新札幌，3 站到大通 T09。换东丰线 H08 往荣町，坐 3 站至 H05。
-15. [东区役所前 → 博物馆][route-15]　**步行 · 约 1 公里 · 15–20 分钟**  
+14. [东区役所前 → 博物馆][route-14]　**步行 · 约 1 公里 · 15–20 分钟**  
    4 号口出向南走，沿红砖外墙拍烟囱夜景。若提前到且赶得上入馆，再看酿造展。
-16. [博物馆 → 白杨馆][route-16]　**步行 · 约 200 米 · 3–5 分钟**  
+15. [博物馆 → 白杨馆][route-15]　**步行 · 约 200 米 · 3–5 分钟**  
    跟园内「ポプラ館」指示走，18:20 到店报到。如仍在排队参拜，提前联系餐厅。
-17. [啤酒园 → 东区役所前站][route-17]　**步行 · 约 1 公里 · 15–25 分钟**  
+16. [啤酒园 → 东区役所前站][route-16]　**步行 · 约 1 公里 · 15–25 分钟**  
    离开啤酒园往北，找「東区役所前」站 4 号口。
-18. [东区役所前 → 丰水薄野][route-18]　**东丰线 · 约 3.6 公里 · 7–8 分钟**  
+17. [东区役所前 → 丰水薄野][route-17]　**东丰线 · 约 3.6 公里 · 7–8 分钟**  
    从 H05 坐往「福住」方向，4 站到「豊水すすきの」H09。
-19. [丰水薄野 → 摩天轮][route-19]　**步行 · 约 700 米 · 10–20 分钟**  
+18. [丰水薄野 → 摩天轮][route-18]　**步行 · 约 700 米 · 10–20 分钟**  
    向西走到南 3 条西 5 丁目，进 NORBESA 上 7 楼。
-20. [摩天轮 → 酒店][route-20]　**步行 · 约 1.1 公里 · 20–30 分钟**  
+19. [摩天轮 → 酒店][route-19]　**步行 · 约 1.1 公里 · 20–30 分钟**  
    20:40 出发，沿站前通往北过大通公园，到北 2 条往东找「ホテル時計台」。
 
 ### 从酒店单独去某一站
 
-[北海道神宫顿宫][from-1] · [头大佛][from-2] · [泷野溪流口][from-3] · [圆山动物园][from-4] · [北海道神宫正宫][from-5] · [札幌啤酒博物馆][from-6] · [白杨馆][from-7] · [摩天轮][from-8]
+[头大佛][from-1] · [泷野溪流口][from-2] · [圆山动物园][from-3] · [北海道神宫正宫][from-4] · [札幌啤酒博物馆][from-5] · [白杨馆][from-6] · [摩天轮][from-7]
 
 ## 出发前确认
 
 - **元旦班次**　真驹内 08:45 的真106 标有「◆」，1 月 1 日停运。排队坐 09:15 真108。错过就改 11:15 去，只看大佛，从头大佛前坐 13:00 回真驹内。
 - **大佛和瀑布**　大佛殿冬季通常 10:00–15:00。元旦管理事务所等休业，带好简餐。若园内道路不安全、步道关闭或大佛排队耽搁，留在头大佛前坐 10:55 或 11:55 真108 回城，末班 14:00。已到滝野峠却错过 11:06，就乘反方向 11:37 回真驹内。
 - **正宫优先**　错过溪流口 12:33 就坐 13:33 回城，跳过动物园。从圆山公园站 3 号口按初诣分流去正宫。动物园元旦 09:30–16:00，15:30 截止入园。
-- **两个地点**　市区顿宫只做清晨初拜。圆山正宫专留 70 分钟，含排队。元旦预计到 18:00 前有交通管制，以现场指引和当日开闭门公告为准。
+- **正宫参拜**　圆山正宫专留 70 分钟，含排队。元旦预计到 18:00 前有交通管制，以现场指引和当日开闭门公告为准。
 - **晚餐前**　博物馆通常 17:30 截止入馆，行程默认看外景。提前到且能入馆再看展，约 42 元。正宫排队久就略过博物馆，如晚餐可能迟到先联系餐厅。
 
-[真驹内站][info-1] · [滝野峠][info-2] · [溪流口回程][info-3] · [初诣分流图][info-4] · [头大佛前回程][info-5] · [瀑布步道][info-6] · [大佛参观][info-7] · [交通管制][info-8] · [地铁假日表][info-9] · [地铁日券][info-10] · [巴士票价][info-11] · [停运信息][info-12] · [大佛正门][info-13] · [公园开园时间][info-14] · [冬季入园][info-15] · [步道实况][info-16] · [啤酒园交通][info-17] · [冬季巴士][info-18] · [动物园][info-19] · [博物馆][info-20] · [订烤肉][info-21] · [顿宫][info-22] · [北海道神宫][info-23] · [泷野交通][info-24] · [头大佛][info-25] · [博物馆开馆日][info-26] · [白杨馆元旦公告][info-27] · [摩天轮][info-28] · [圆山站直达正宫][info-29] · [顿宫参拜时间][info-30]
+[真驹内站][info-1] · [滝野峠][info-2] · [溪流口回程][info-3] · [初诣分流图][info-4] · [头大佛前回程][info-5] · [瀑布步道][info-6] · [大佛参观][info-7] · [交通管制][info-8] · [地铁假日表][info-9] · [地铁日券][info-10] · [巴士票价][info-11] · [停运信息][info-12] · [大佛正门][info-13] · [公园开园时间][info-14] · [冬季入园][info-15] · [步道实况][info-16] · [啤酒园交通][info-17] · [冬季巴士][info-18] · [动物园][info-19] · [博物馆][info-20] · [订烤肉][info-21] · [北海道神宫][info-22] · [泷野交通][info-23] · [头大佛][info-24] · [博物馆开馆日][info-25] · [白杨馆元旦公告][info-26] · [摩天轮][info-27] · [圆山站直达正宫][info-28]
 
 ## 路线示意
 
@@ -97,13 +95,13 @@
 
 [日本国土地理院底图][gsi]，连线仅表示游览顺序，具体路口请点分段导航。
 
-照片来源　[北海道神宫顿宫][photo-1] · [头大佛殿][photo-2] · [泷野瀑布][photo-3] · [圆山动物园][photo-4] · [北海道神宫正宫][photo-5] · [啤酒博物馆][photo-6]
+照片来源　[头大佛殿][photo-1] · [泷野瀑布][photo-2] · [圆山动物园][photo-3] · [北海道神宫正宫][photo-4] · [啤酒博物馆][photo-5]
 
 [五日总览](README.md) · [前一天](day-01.md) · [后一天](day-03.md)
 
-[stop-01]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E9%A0%93%E5%AE%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E6%9D%B13%E4%B8%81%E7%9B%AE&travelmode=walking>
-[stop-02]: <https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%20%E9%A0%93%E5%AE%AE%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E6%9D%B13%E4%B8%81%E7%9B%AE>
-[stop-03]: <https://www.google.com/maps/dir/?api=1&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E9%A0%93%E5%AE%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E6%9D%B13%E4%B8%81%E7%9B%AE&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&travelmode=transit>
+[stop-01]: <https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35>
+[stop-02]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%A4%A7%E9%80%9A%E9%A7%85+%E5%8D%97%E5%8C%97%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
+[stop-03]: <https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E9%80%9A%E9%A7%85+%E5%8D%97%E5%8C%97%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&travelmode=transit>
 [stop-04]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&displist=20261211_3_%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85.pdf&hdnki=20261211>
 [stop-05]: <https://www.takinoreien.com/pages/107/>
 [stop-06]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E9%A0%AD%E5%A4%A7%E4%BB%8F%E6%AE%BF&destination=%E6%BB%9D%E9%87%8E%E5%B3%A0+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&travelmode=walking&waypoints=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E3%83%A2%E3%82%A2%E3%82%A4%E5%83%8F>
@@ -120,34 +118,32 @@
 [stop-17]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&destination=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&travelmode=transit>
 [stop-18]: <https://www.norbesa.jp/noria/>
 [stop-19]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&travelmode=walking>
-[route-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E9%A0%93%E5%AE%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E6%9D%B13%E4%B8%81%E7%9B%AE&travelmode=walking>
-[route-2]: <https://www.google.com/maps/dir/?api=1&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E9%A0%93%E5%AE%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E6%9D%B13%E4%B8%81%E7%9B%AE&destination=%E5%A4%A7%E9%80%9A%E9%A7%85+%E5%8D%97%E5%8C%97%E7%B7%9A+%E6%9C%AD%E5%B9%8C&travelmode=walking>
-[route-3]: <https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E9%80%9A%E9%A7%85+%E6%9D%B1%E8%A5%BF%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&travelmode=transit>
-[route-4]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&destination=%E9%A0%AD%E5%A4%A7%E4%BB%8F%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
-[route-5]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E9%A0%AD%E5%A4%A7%E4%BB%8F%E6%AE%BF&destination=%E6%BB%9D%E9%87%8E%E5%B3%A0+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&travelmode=walking&waypoints=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E3%83%A2%E3%82%A2%E3%82%A4%E5%83%8F>
-[route-6]: <https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E9%87%8E%E5%B3%A0+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&destination=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&travelmode=transit>
-[route-7]: <https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92+%E6%B8%93%E6%B5%81%E5%8F%A3%E9%A7%90%E8%BB%8A%E5%A0%B4&destination=%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%99%E3%83%84%E3%81%AE%E6%BB%9D+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
-[route-8]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&travelmode=transit>
-[route-9]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&destination=%E5%A4%A7%E9%80%9A%E9%A7%85+%E6%9D%B1%E8%A5%BF%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
-[route-10]: <https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E9%80%9A%E9%A7%85+%E6%9D%B1%E8%A5%BF%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&travelmode=transit>
-[route-11]: <https://www.google.com/maps/dir/?api=1&origin=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%86%86%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92+%E6%AD%A3%E9%96%80&travelmode=walking>
-[route-12]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%86%86%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92+%E6%AD%A3%E9%96%80&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E7%AC%AC%E4%B8%89%E9%B3%A5%E5%B1%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
-[route-13]: <https://www.google.com/maps/dir/?api=1&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E6%9C%AC%E6%AE%BF+%E6%9C%AD%E5%B9%8C&destination=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&travelmode=walking>
-[route-14]: <https://www.google.com/maps/dir/?api=1&origin=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&destination=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
-[route-15]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8&travelmode=walking>
-[route-16]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&travelmode=walking>
-[route-17]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&destination=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
-[route-18]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E8%B1%8A%E6%B0%B4%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85&travelmode=transit>
-[route-19]: <https://www.google.com/maps/dir/?api=1&origin=%E8%B1%8A%E6%B0%B4%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85&destination=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&travelmode=walking>
-[route-20]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&travelmode=walking>
-[from-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E9%A0%93%E5%AE%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E6%9D%B13%E4%B8%81%E7%9B%AE&travelmode=walking>
-[from-2]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E9%A0%AD%E5%A4%A7%E4%BB%8F%E6%AE%BF&travelmode=transit>
-[from-3]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
-[from-4]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%86%86%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92+%E6%AD%A3%E9%96%80&travelmode=transit>
-[from-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E6%9C%AC%E6%AE%BF+%E6%9C%AD%E5%B9%8C&travelmode=transit>
-[from-6]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8&travelmode=transit>
-[from-7]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&travelmode=transit>
-[from-8]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&travelmode=walking>
+[route-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%A4%A7%E9%80%9A%E9%A7%85+%E5%8D%97%E5%8C%97%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
+[route-2]: <https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E9%80%9A%E9%A7%85+%E6%9D%B1%E8%A5%BF%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&travelmode=transit>
+[route-3]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&destination=%E9%A0%AD%E5%A4%A7%E4%BB%8F%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
+[route-4]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E9%A0%AD%E5%A4%A7%E4%BB%8F%E6%AE%BF&destination=%E6%BB%9D%E9%87%8E%E5%B3%A0+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&travelmode=walking&waypoints=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E3%83%A2%E3%82%A2%E3%82%A4%E5%83%8F>
+[route-5]: <https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E9%87%8E%E5%B3%A0+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&destination=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA&travelmode=transit>
+[route-6]: <https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92+%E6%B8%93%E6%B5%81%E5%8F%A3%E9%A7%90%E8%BB%8A%E5%A0%B4&destination=%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%99%E3%83%84%E3%81%AE%E6%BB%9D+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
+[route-7]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&travelmode=transit>
+[route-8]: <https://www.google.com/maps/dir/?api=1&origin=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&destination=%E5%A4%A7%E9%80%9A%E9%A7%85+%E6%9D%B1%E8%A5%BF%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
+[route-9]: <https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E9%80%9A%E9%A7%85+%E6%9D%B1%E8%A5%BF%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&travelmode=transit>
+[route-10]: <https://www.google.com/maps/dir/?api=1&origin=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%86%86%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92+%E6%AD%A3%E9%96%80&travelmode=walking>
+[route-11]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%86%86%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92+%E6%AD%A3%E9%96%80&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E7%AC%AC%E4%B8%89%E9%B3%A5%E5%B1%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
+[route-12]: <https://www.google.com/maps/dir/?api=1&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E6%9C%AC%E6%AE%BF+%E6%9C%AD%E5%B9%8C&destination=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&travelmode=walking>
+[route-13]: <https://www.google.com/maps/dir/?api=1&origin=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&destination=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
+[route-14]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8&travelmode=walking>
+[route-15]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&travelmode=walking>
+[route-16]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&destination=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
+[route-17]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9D%B1%E5%8C%BA%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E8%B1%8A%E6%B0%B4%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85&travelmode=transit>
+[route-18]: <https://www.google.com/maps/dir/?api=1&origin=%E8%B1%8A%E6%B0%B4%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85&destination=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&travelmode=walking>
+[route-19]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&travelmode=walking>
+[from-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E9%A0%AD%E5%A4%A7%E4%BB%8F%E6%AE%BF&travelmode=transit>
+[from-2]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>
+[from-3]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%86%86%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92+%E6%AD%A3%E9%96%80&travelmode=transit>
+[from-4]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E6%9C%AC%E6%AE%BF+%E6%9C%AD%E5%B9%8C&travelmode=transit>
+[from-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8&travelmode=transit>
+[from-6]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&travelmode=transit>
+[from-7]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&travelmode=walking>
 [info-1]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85&displist=20261211_3_%E7%9C%9F%E9%A7%92%E5%86%85%E9%A7%85.pdf&hdnki=20261211>
 [info-2]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E6%BB%9D%E9%87%8E%E5%B3%A0&displist=20261211_3_%E6%BB%9D%E9%87%8E%E5%B3%A0.pdf&hdnki=20261211>
 [info-3]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3&displist=20261211_3_%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E5%85%AC%E5%9C%92%E6%B8%93%E6%B5%81%E5%8F%A3.pdf&hdnki=20261211#page=2>
@@ -169,19 +165,16 @@
 [info-19]: <https://www.city.sapporo.jp/zoo/s077/166519.html>
 [info-20]: <https://www.sapporobeer.jp/brewery/s_museum/kengaku/>
 [info-21]: <https://sapporo-bier-garten.jp/reserve/>
-[info-22]: <https://tongusan.jp/precincts/>
-[info-23]: <https://www.hokkaidojingu.or.jp/>
-[info-24]: <https://takinopark.com/access/>
-[info-25]: <https://www.takinoreien.com/pages/207/>
-[info-26]: <https://www.sapporobeer.jp/brewery/s_museum/access/>
-[info-27]: <https://sapporo-bier-garten.jp/information/25237/>
-[info-28]: <https://www.norbesa.jp/noria/>
-[info-29]: <https://www.google.com/maps/dir/?api=1&origin=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E7%AC%AC%E4%BA%8C%E9%B3%A5%E5%B1%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
-[info-30]: <https://www.visit-hokkaido.jp/spot/detail_13047.html>
+[info-22]: <https://www.hokkaidojingu.or.jp/>
+[info-23]: <https://takinopark.com/access/>
+[info-24]: <https://www.takinoreien.com/pages/207/>
+[info-25]: <https://www.sapporobeer.jp/brewery/s_museum/access/>
+[info-26]: <https://sapporo-bier-garten.jp/information/25237/>
+[info-27]: <https://www.norbesa.jp/noria/>
+[info-28]: <https://www.google.com/maps/dir/?api=1&origin=%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92%E9%A7%85+%E6%9C%AD%E5%B9%8C&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE+%E7%AC%AC%E4%BA%8C%E9%B3%A5%E5%B1%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
 [gsi]: <https://maps.gsi.go.jp/development/ichiran.html>
-[photo-1]: <https://www.niwaka.com/ksm/wedding-venue/Hokkaido/010304/>
-[photo-2]: <https://www.japan.travel/en/uk/inspiration/the-10-best-things-to-do-and-see-in-sapporo-the-capital-of-the-north/>
-[photo-3]: <https://www.sapporo.travel/sightseeing.photolibrary/area/area07/1751/>
-[photo-4]: <https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000374/>
-[photo-5]: <https://tour.interpark.com/freeya/Spot/View.aspx?SpotNo=111924>
-[photo-6]: <https://sbg-online.shop/>
+[photo-1]: <https://www.japan.travel/en/uk/inspiration/the-10-best-things-to-do-and-see-in-sapporo-the-capital-of-the-north/>
+[photo-2]: <https://www.sapporo.travel/sightseeing.photolibrary/area/area07/1751/>
+[photo-3]: <https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000374/>
+[photo-4]: <https://tour.interpark.com/freeya/Spot/View.aspx?SpotNo=111924>
+[photo-5]: <https://sbg-online.shop/>
