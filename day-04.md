@@ -4,7 +4,7 @@
 
 **1 月 3 日 · 周日**　札幌 → 旭川 → 旭岳 → 札幌
 
-06:35 从酒店出发。旭川站 09:15 上车，旭岳 14:55 回程。晚饭后默认去汤香乡，只有能提前吃完且山上天气好时，才把泡汤换成藻岩山夜景。
+06:35 从华盛顿 R&B 出发。旭川站 09:15 上车，旭岳 14:55 回程。晚饭后默认去汤香乡，只有能提前吃完且山上天气好时，才把泡汤换成藻岩山夜景。
 
 ![旭岳空中缆车、晴天可见火山蒸汽、藻岩山望札幌、薄野天然温泉汤香乡](day-04-photos.jpg)
 
@@ -12,7 +12,7 @@
 
 | 当地时间 | 地点与活动 | 怎么走、看什么 |
 |---|---|---|
-| 06:35 – 07:13 | [酒店 → JR 札幌站][route-1] | 出发前查 JR、66 路和旭岳风况。经地下通道 3 号口向北走约 600 米，进站找站台。 |
+| 06:35 – 07:13 | [酒店 → JR 札幌站][route-1] | 出发前查 JR、66 路和旭岳风况。从 R&B 向北走到南口，过东检票口后找站台。 |
 | 07:13 – 08:40 | [札幌站 → 旭川站][stop-01] | 四日券坐 Lilac 3 号，提前订好往返指定席。到站前再查缆车。 |
 | 08:40 – 09:15 | [北口东侧 9 号站牌][stop-02] | 出站直奔 66 路「いで湯号」队尾，争取 08:50 前到。若满员或误车，改逛旭川。 |
 | 09:15 – 11:03 | [旭川站 → 旭岳][stop-03] | 坐到终点「旭岳」。每人单程 约 96 元，用现金时，上车取整理券，下车付款。 |
@@ -27,14 +27,14 @@
 | 19:15 – 20:45 | [THE BUFFET 自助餐][stop-10] | 目标时段，待店方确认。三人预留 600 元。没订到或久候就改吃站内简餐。 |
 | 20:45 – 21:15 | [大丸 → 汤香乡][stop-13] | 三人打车到 JASMAC PLAZA，去 2 楼前台。若已改去藻岩山，跳过泡汤。 |
 | 21:15 – 22:30 | [薄野天然温泉][stop-14] | 泡露天桧木池，含浴衣和毛巾。最晚 23:00 入场，元旦期间无夜间优惠。 |
-| 22:30 – 22:55 | [汤香乡 → 酒店][route-12] | 大堂叫车回酒店，给司机看「ホテル時計台 北2条西3丁目1-35」。 |
+| 22:30 – 22:55 | [汤香乡 → 酒店][route-12] | 大堂叫车回酒店，给司机看「ワシントンR&Bホテル札幌北3西2 北3条西2丁目1-30」。 |
 
 ## 分段导航
 
 距离与耗时为规划估算，候车、排队和停留另计。点每段查 Google 地图，缆车点开查官网。
 
-1. [酒店 → 札幌站][route-1]　**步行 · 约 600 米 · 10–15 分钟**  
-   从チ・カ・ホ 3 号口下地下，向北跟「JR札幌駅」走，到 JR 检票口。
+1. [酒店 → 札幌站][route-1]　**步行 · 平常约 5 分钟，雪天留 10–15 分钟**
+   从酒店楼下 7-Eleven 沿蟹本家一侧向北，走札幌站南口，到 JR 东检票口。
 2. [札幌站 → 旭川站][route-2]　**JR 特急 · 约 136.8 公里 · 87 分钟**  
    07:13 乘 Lilac 3 号到旭川，出站往北口。
 3. [旭川站 → 北口 9 号站牌][route-3]　**站前步行 · 约 200 米 · 5–10 分钟**  
@@ -100,7 +100,7 @@
 [stop-12]: <https://mt-moiwa.jp/>
 [stop-13]: <https://www.google.com/maps/dir/?api=1&origin=THE+BUFFET+%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97+8%E9%9A%8E&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B9%AF%E9%A6%99%E9%83%B7&travelmode=driving>
 [stop-14]: <https://www.jasmacplaza.jp/onsen/>
-[route-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
+[route-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
 [route-2]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit>
 [route-3]: <https://www.google.com/maps/dir/?api=1&origin=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E6%97%AD%E5%B7%9D%E9%A7%85%E5%89%8D+9%E7%95%AA%E3%81%AE%E3%82%8A%E3%81%B0+%E6%97%AD%E5%B7%9D%E5%B8%82&travelmode=walking>
 [route-4]: <https://www.google.com/maps/dir/?api=1&origin=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E6%97%AD%E5%B2%B3%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85+%E6%9D%B1%E5%B7%9D%E7%94%BA&travelmode=transit>
@@ -108,15 +108,15 @@
 [route-6]: <https://www.google.com/maps/dir/?api=1&origin=%E6%97%AD%E5%B2%B3%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85+%E6%9D%B1%E5%B7%9D%E7%94%BA&destination=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit>
 [route-7]: <https://www.google.com/maps/dir/?api=1&origin=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit>
 [route-8]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=THE+BUFFET+%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97+8%E9%9A%8E&travelmode=walking>
-[route-9]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9C%AD%E5%B9%8C%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&travelmode=driving>
+[route-9]: <https://www.google.com/maps/dir/?api=1&origin=%E6%9C%AD%E5%B9%8C%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=driving>
 [route-10]: <https://mt-moiwa.jp/>
 [route-11]: <https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B9%AF%E9%A6%99%E9%83%B7&travelmode=driving>
-[route-12]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B9%AF%E9%A6%99%E9%83%B7&destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&travelmode=driving>
-[from-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit>
-[from-2]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E6%97%AD%E5%B2%B3%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85+%E6%9D%B1%E5%B7%9D%E7%94%BA&travelmode=transit>
-[from-3]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=THE+BUFFET+%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97+8%E9%9A%8E&travelmode=walking>
-[from-4]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E6%9C%AD%E5%B9%8C%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit>
-[from-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%972%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1-35&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B9%AF%E9%A6%99%E9%83%B7&travelmode=transit>
+[route-12]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B9%AF%E9%A6%99%E9%83%B7&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=driving>
+[from-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E6%97%AD%E5%B7%9D%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit>
+[from-2]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E6%97%AD%E5%B2%B3%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85+%E6%9D%B1%E5%B7%9D%E7%94%BA&travelmode=transit>
+[from-3]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=THE+BUFFET+%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97+8%E9%9A%8E&travelmode=walking>
+[from-4]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E6%9C%AD%E5%B9%8C%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit>
+[from-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B9%AF%E9%A6%99%E9%83%B7&travelmode=transit>
 [info-1]: <https://www.eki-net.com/zh-CHS/jreast-train-reservation/Top/Index>
 [info-2]: <https://www.asahikawa-denkikidou.jp/asahidaek_line/>
 [info-3]: <https://asahidake.hokkaido.jp/ja/>
