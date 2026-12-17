@@ -4,7 +4,7 @@
 
 **1 月 4 日 · 周一**　札幌 → 新千岁 → 香港 → 深圳
 
-08:15 在华盛顿 R&B 退房。离开前先查 JR 和航班。天气正常就把行李存在札幌站，购物最迟 10:30 结束，坐 11:00 的 Airport 64 号。遇大雪预警就取消购物，提前去机场。
+08:15 退房，行李留在 R&B 前台，当天取回。10:20 结束购物，10:30 回酒店取箱，11:00 坐机场快车。遇大雪或减班，带行李提早去机场。
 
 ![友都八喜札幌店、模型区陈列参考、东急 7 楼 GU、优衣库、国际线北侧免税店](day-05-photos.jpg)
 
@@ -12,15 +12,16 @@
 
 | 当地时间 | 地点与活动 | 怎么走、看什么 |
 |---|---|---|
-| 08:15 – 08:45 | [退房、存行李][stop-01] | 从 R&B 经南口走到 JR 札幌站东大厅，在闸外寄存，拍下箱号和附近标志。若大柜已满，去西厅找，取行李也改走西厅。 |
-| 08:45 – 09:15 | [西厅三明治早餐][stop-02] | 到 Sandria 自动售货机买厚蛋三明治。四日券已过期，顺路买好机场票或给交通卡充值。 |
+| 08:15 – 08:45 | [退房、酒店寄存][luggage] | 大件行李留在 R&B 前台，当天免费取回。护照和贵重物品随身带。步行到札幌站西厅。 |
+| 08:45 – 09:15 | [西厅三明治早餐][stop-02] | Sandria 售货机排队就去便利店。四日券若 12 月 31 日启用，今天另买机场票。 |
 | 09:15 – 09:30 | [步行到友都八喜][stop-03] | 从车站西侧走到札幌店，通常 09:30 开门。 |
 | 09:30 – 09:40 | [3 楼 · 动漫周边][stop-04] | 按清单找手办、拼装模型和卡牌。要慢慢逛就只去友都八喜。 |
 | 09:40 – 09:45 | [2 楼 · 电子产品][stop-05] | 有目标型号再停留，看耳机、便携音响或相机。 |
-| 09:45 – 10:00 | [1 楼 · 游戏与结账][stop-06] | 看游戏卡带、手柄和主机配件。10:00 前结清、行李在东厅、衣服有明确款号，才加逛东急。 |
-| 10:00 – 10:15 | [步行到东急百货][stop-07] | 穿过札幌站到南口东侧，上东急 7 楼。行李若存在西厅，建议留在车站西侧。 |
-| 10:15 – 10:30 | [GU 与优衣库][stop-08] | 只取目标款，不试衣。10:20 开始结账，排队太久就放弃。10:30 前离店。 |
-| 10:30 – 11:00 | [回站取行李][stop-09] | 按照片找寄存箱，取齐三人行李。10:50 前进闸，核对往新千岁机场的站台。 |
+| 09:45 – 09:55 | [1 楼 · 游戏与结账][stop-06] | 看游戏卡带和手柄。09:55 前结账，来不及就跳过东急。 |
+| 09:55 – 10:10 | [步行到东急百货][stop-07] | 穿过札幌站去南口东侧的东急 7 楼。 |
+| 10:10 – 10:20 | [GU 与优衣库][stop-08] | 只拿目标款，不排长队，10:20 离店。 |
+| 10:20 – 10:30 | [东急 → R&B][route-5] | 回酒店前台取三人的行李。雪天提早出商场。 |
+| 10:30 – 11:00 | [酒店取箱 → 札幌站][route-1] | 取齐行李再出发。10:50 前进站核对站台，留好上车时间。 |
 | 11:00 – 11:37 | [札幌 → 新千岁机场][stop-10] | 乘 Airport 64 号到终点。错过就看发车屏，备选 66 号（11:04 → 11:47）、68 号（11:19 → 11:57）。 |
 | 11:37 – 12:00 | [步行到国际线 3 楼][route-7] | 国内线 B1 出站，上 2 楼走连廊，再上国际线 3 楼。 |
 | 12:00 – 12:20 | [退税海关确认][stop-11] | 各自带护照和全部退税商品去免税手续终端。若提示查验，先去海关出示商品，完成确认后再托运。 |
@@ -33,18 +34,20 @@
 距离与耗时为规划估算，候车、排队和停留另计。点每段查 Google 地图。
 
 1. [酒店 → 札幌站东大厅][route-1]　**步行 · 带行李留 10–15 分钟**
-   08:15 退房，从 7-Eleven 沿蟹本家一侧向北，经南口往「東改札口」走，在闸外存行李。
+   08:15 退房后在酒店寄存。早上轻装到站，10:30 回酒店取箱后再走这段。
 2. [东大厅 → 西厅早餐][route-2]　**站内步行 · 约 250 米 · 4–7 分钟**  
    不用进闸，跟「西コンコース」走，找 Sandria 三明治机。
 3. [西厅 → 友都八喜][route-3]　**步行 · 约 350 米 · 6–10 分钟**  
    从西侧往北 6 条西 5 丁目走，09:30 开门后先上 3 楼。
 4. [友都八喜 → 东急百货][route-4]　**步行 · 约 750 米 · 12–15 分钟**  
-   仅在还有时间时 10:00 离开，经车站向东南走，到「さっぽろ東急百貨店」上 7 楼。只逛友都八喜就从西侧直接回站。
-5. [东急百货 → 札幌站东大厅][route-5]　**步行 · 约 400 米 · 7–10 分钟**  
-   10:30 离开，回东大厅取行李，再到 JR 进站乘车。
-6. [札幌站 → 新千岁机场][route-6]　**JR · 约 46.6 公里 · 37 分钟**
+   09:55 离开友都八喜，经车站到东急 7 楼。雪天直接回酒店。
+5. [东急百货 → R&B][route-5]　**步行 · 约 5–10 分钟**
+   10:20 前离开东急，沿站前街区回酒店。
+6. [R&B → 札幌站东大厅][route-1]　**带箱步行 · 10–15 分钟**
+   10:30 取箱，确认物品齐全再去南口。
+7. [札幌站 → 新千岁机场][route-6]　**JR · 约 46.6 公里 · 37 分钟**
    11:00 乘 Airport 64 号到终点，自由席 约 51 元，指定席另付费。
-7. [机场站 → 国际线 3 楼][route-7]　**步行 · 约 900 米 · 15–20 分钟**  
+8. [机场站 → 国际线 3 楼][route-7]　**步行 · 约 900 米 · 15–20 分钟**
    从国内线 B1 上 2 楼，沿「国際線」连廊走到国际航站楼，再上 3 楼办退税确认和值机。
 
 ### 从酒店单独去某一站
@@ -55,7 +58,7 @@
 
 - 前一晚和退房前各查一次 [JR 列车运行][jr-status] 和航班。大雪时趁列车仍在运行，带行李直接去机场，不寄存、不购物。
 - 退房时若 JR 停运而高速公路通行，先查 [机场巴士][info-7] 是否发车，再到[札幌駅前站牌][bus-stop]排队。优先选本站始发的 09:10 → 10:27 或 09:20 → 10:37，备选 09:30 → 10:47。成人 约 62 元，到国内线再走连廊。巴士也可能满员或堵车，能早走就早走。若购物期间才停运，立即取行李，查下一班和路况，同时联系航司确认值机安排。
-- 先查新年营业时间、游戏语言、电压和保修范围。想试衣就跳过友都八喜，直接去东急。寄存柜都满了就带行李提前去机场。
+- 先查新年营业时间、游戏语言、电压和保修范围。想试衣就跳过友都八喜，直接去东急。回程先到 R&B 取箱，行李勿留在车站。
 - 2026 年 11 月起，符合条件的购物先付含税价，在店内办好退税登记。离境前先完成海关确认，再交托运行李。退款方式向店家确认。
 
 [日本官方目录][catalog] · [国内同款价格][price] · [日本购物退税流程][info-8]
@@ -83,7 +86,7 @@
 [stop-06]: <https://www.yodobashi.com/ec/store/floor/0063/?pagetype_smartphone=pc>
 [stop-07]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9+%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%9C%AD%E5%B9%8C&destination=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
 [stop-08]: <https://www.tokyu-dept.co.jp/sapporo/floor/7f.html>
-[stop-09]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9D%B1%E6%94%B9%E6%9C%AD%E5%8F%A3&travelmode=walking>
+[stop-09]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>
 [stop-10]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E9%A7%85&travelmode=transit>
 [stop-11]: <https://www.hokkaido-airports.com/ja/new-chitose/service/money/customs-tax-refund-kiosk/>
 [stop-12]: <https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/279/>
@@ -92,7 +95,7 @@
 [route-2]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9D%B1%E6%94%B9%E6%9C%AD%E5%8F%A3&destination=%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%82%A2+%E8%87%AA%E5%8B%95%E8%B2%A9%E5%A3%B2%E6%A9%9F+%E6%9C%AD%E5%B9%8C%E9%A7%85+%E8%A5%BF%E3%82%B3%E3%83%B3%E3%82%B3%E3%83%BC%E3%82%B9&travelmode=walking>
 [route-3]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%82%A2+%E8%87%AA%E5%8B%95%E8%B2%A9%E5%A3%B2%E6%A9%9F+%E6%9C%AD%E5%B9%8C%E9%A7%85+%E8%A5%BF%E3%82%B3%E3%83%B3%E3%82%B3%E3%83%BC%E3%82%B9&destination=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9+%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%9C%AD%E5%B9%8C&travelmode=walking>
 [route-4]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9+%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%9C%AD%E5%B9%8C&destination=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
-[route-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9D%B1%E6%94%B9%E6%9C%AD%E5%8F%A3&travelmode=walking>
+[route-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>
 [route-6]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E9%A7%85&travelmode=transit>
 [route-7]: <https://www.google.com/maps/dir/?api=1&origin=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E9%A7%85&destination=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF+%E5%9B%BD%E9%9A%9B%E7%B7%9A%E5%87%BA%E7%99%BA%E3%83%AD%E3%83%93%E3%83%BC&travelmode=walking>
 [from-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9D%B1%E6%94%B9%E6%9C%AD%E5%8F%A3&travelmode=walking>
@@ -117,3 +120,4 @@
 [photo-2]: <https://x.com/zjev02645/status/2058834102141538735>
 [photo-3]: <https://www.seventietwo.com/ja/news/Uniqlo_gu_sapporo_tokyu>
 [photo-4]: <https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/181/>
+[luggage]: <https://www.washingtonhotel.co.jp/rb/sapporo/faq/>
