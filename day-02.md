@@ -6,7 +6,7 @@
 
 08:10 从 R&B 去地铁札幌站，乘南北线到真驹内。15:30–17:25 留给北海道神宫正宫。19:30 白杨馆烤肉待订，21:30 坐薄野普通摩天轮。
 
-![头大佛殿、泷野瀑布、圆山动物园、北海道神宫正宫、啤酒博物馆](day-02-photos.jpg)
+![头大佛殿、泷野瀑布、圆山动物园、北海道神宫正宫、啤酒博物馆、白杨馆烤羊肉、薄野摩天轮](day-02-photos.jpg)
 
 ## 当天安排
 
@@ -99,7 +99,7 @@
 
 [日本国土地理院底图][gsi]，连线仅表示游览顺序，具体路口请点分段导航。
 
-照片来源　[头大佛殿][photo-1] · [泷野瀑布][photo-2] · [圆山动物园][photo-3] · [北海道神宫正宫][photo-4] · [啤酒博物馆][photo-5]
+照片来源　[头大佛殿][photo-1] · [泷野瀑布][photo-2] · [圆山动物园][photo-3] · [北海道神宫正宫][photo-4] · [啤酒博物馆][photo-5] · [白杨馆烤羊肉][photo-6] · [薄野摩天轮][photo-7]
 
 [五日总览](README.md) · [前一天](day-01.md) · [后一天](day-03.md)
 
@@ -182,5 +182,7 @@
 [photo-3]: <https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000374/>
 [photo-4]: <https://tour.interpark.com/freeya/Spot/View.aspx?SpotNo=111924>
 [photo-5]: <https://sbg-online.shop/>
+[photo-6]: <https://tabelog.com/hokkaido/A0101/A010202/1038859/>
+[photo-7]: <https://www.gutabi.jp/spot/detail/3286>
 [cab]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92+%E3%83%9D%E3%83%97%E3%83%A9%E9%A4%A8&destination=%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+%E6%9C%AD%E5%B9%8C&travelmode=driving>
 [poplar]: <https://www.tablecheck.com/ja/sapporobiergarten-poplarkan/reserve/message>

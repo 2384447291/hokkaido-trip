@@ -6,7 +6,7 @@
 
 06:35 从 R&B 出发。没有约车就坐 09:15 和 14:55 的 66 路，18:45 争取吃大丸自助餐，20:20 步行去 JR 塔日航酒店泡汤。只有接送和日归接待都确认后才改走湧駒荘路线。
 
-![旭岳空中缆车、晴天可见火山蒸汽、藻岩山望札幌、薄野天然温泉汤香乡](day-04-photos.jpg)
+![旭岳空中缆车、晴天可见火山蒸汽、旭岳雪林、大丸自助餐入口、JR 塔日航温泉、藻岩山望札幌、薄野天然温泉汤香乡](day-04-photos.jpg)
 
 ## 当天安排
 
@@ -85,7 +85,7 @@
 
 [日本国土地理院底图][gsi]，连线表示游览顺序。实际路线见上方导航。
 
-照片来源　[旭岳空中缆车][photo-1] · [晴天可见火山蒸汽][photo-2] · [藻岩山望札幌][photo-3] · [薄野天然温泉汤香乡][photo-4]
+照片来源　[旭岳空中缆车][photo-1] · [晴天可见火山蒸汽][photo-2] · [旭岳雪林][photo-3] · [大丸自助餐入口][photo-4] · [JR 塔日航温泉][photo-5] · [藻岩山望札幌][photo-6] · [薄野天然温泉汤香乡][photo-7]
 
 [五日总览](README.md) · [前一天](day-03.md) · [后一天](day-05.md)
 
@@ -137,8 +137,11 @@
 [gsi]: <https://maps.gsi.go.jp/development/ichiran.html>
 [photo-1]: <https://hokkaido-tw-2021.ranaextractive.jp/destinations/enjoy-stunning-views-from-the-daisetsuzan-asahidake-ropeway>
 [photo-2]: <https://www.furanopowdertours.com/post/asahidake-backcountry>
-[photo-3]: <https://www.sapporo.travel/sightseeing.photolibrary/area/area04/10084/>
-[photo-4]: <https://www.susukino.tv/shop_detail.php?shop_id=toukakyou>
+[photo-3]: <https://note.com/kanegon_hobo/n/n49ae2230fd54>
+[photo-4]: <https://www.nilax.jp/store/39>
+[photo-5]: <https://www.jrhotels.co.jp/tower/spa/>
+[photo-6]: <https://www.sapporo.travel/sightseeing.photolibrary/area/area04/10084/>
+[photo-7]: <https://www.susukino.tv/shop_detail.php?shop_id=toukakyou>
 [tower-spa]: <https://www.jrhotels.co.jp/tower/spa/>
 [spa-ride]: <https://www.google.com/maps/dir/?api=1&origin=THE+BUFFET+%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97&destination=JR%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%9B%E3%83%86%E3%83%AB%E6%97%A5%E8%88%AA%E6%9C%AD%E5%B9%8C+%E3%83%97%E3%83%A9%E3%82%A6%E3%83%96%E3%83%A9%E3%83%B3&travelmode=walking>
 [spa-hotel]: <https://www.google.com/maps/dir/?api=1&origin=JR%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%9B%E3%83%86%E3%83%AB%E6%97%A5%E8%88%AA%E6%9C%AD%E5%B9%8C+%E3%83%97%E3%83%A9%E3%82%A6%E3%83%96%E3%83%A9%E3%83%B3&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>

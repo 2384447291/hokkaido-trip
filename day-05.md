@@ -6,7 +6,7 @@
 
 08:15 退房，行李留在 R&B 前台，当天取回。10:20 结束购物，10:30 回酒店取箱，11:00 坐机场快车。遇大雪或减班，带行李提早去机场。
 
-![友都八喜札幌店、模型区陈列参考、东急 7 楼 GU、优衣库、国际线北侧免税店](day-05-photos.jpg)
+![友都八喜札幌店、模型区陈列参考、东急 7 楼 GU、优衣库、JR 机场快车、新千岁国际航站楼、国际线北侧免税店、大心拉面店](day-05-photos.jpg)
 
 ## 当天安排
 
@@ -73,7 +73,7 @@
 
 [日本国土地理院底图][gsi]，连线表示游览顺序。实际路线见上方导航。
 
-照片来源　[友都八喜札幌店][photo-1] · [模型区陈列参考][photo-2] · [东急 7 楼 GU、优衣库][photo-3] · [国际线北侧免税店][photo-4]
+照片来源　[友都八喜札幌店][photo-1] · [模型区陈列参考][photo-2] · [东急 7 楼 GU、优衣库][photo-3] · [JR 机场快车][photo-4] · [新千岁国际航站楼][photo-5] · [国际线北侧免税店][photo-6] · [大心拉面店][photo-7]
 
 [五日总览](README.md) · [前一天](day-04.md)
 
@@ -119,5 +119,8 @@
 [photo-1]: <https://www.fleemy.com/sights-and-shopping-enjoying-sapporo-station-area/>
 [photo-2]: <https://x.com/zjev02645/status/2058834102141538735>
 [photo-3]: <https://www.seventietwo.com/ja/news/Uniqlo_gu_sapporo_tokyu>
-[photo-4]: <https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/181/>
+[photo-4]: <https://ameblo.jp/hakodatebus183/entry-12917352711.html>
+[photo-5]: <https://note.com/ryokouikouyo/n/n694ccb6ae9f6>
+[photo-6]: <https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/181/>
+[photo-7]: <https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/279/>
 [luggage]: <https://www.washingtonhotel.co.jp/rb/sapporo/faq/>

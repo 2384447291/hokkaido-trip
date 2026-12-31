@@ -6,6 +6,8 @@
 
 21:30 从酒店出发，22:15 吃山冈家，零点听钟，00:15 回酒店。全程步行，记得带房卡。等位超过 10 分钟，吃完直接去钟楼。
 
+![北三条广场、红砖厅舍、站前通灯树、大通公园雪景、札幌电视塔、狸小路 1 丁目入口、山冈家店面、山冈家味噌拉面、R&B 酒店入口、札幌市钟楼、钟楼夜景、北大校园 · 路线外](day-01-photos.jpg)
+
 ## 当天安排
 
 | 当地时间 | 地点与活动 | 怎么走、看什么 |
@@ -76,9 +78,13 @@
 
 ## 路线示意
 
-照片来源　[R&B 酒店外观][photo-2] · [站前通灯树][photo-3] · [札幌市钟楼][photo-4]
+![札幌跨年步行图，酒店出发，北三条广场、大通公园、电视塔、狸小路、山冈家，回酒店后往返钟楼](day-01-map.jpg)
 
-## 步行路线图
+[日本国土地理院底图][gsi]，圆圈对应分段导航，地名后的数字为距酒店的直线公里数。第 6、8 段回酒店。红砖厅舍从北三条广场远眺，北大校园照片仅供参考。
+
+照片来源　[北三条广场][photo-1] · [红砖厅舍][photo-2] · [站前通灯树][photo-3] · [大通公园雪景][photo-4] · [札幌电视塔][photo-5] · [狸小路 1 丁目入口][photo-6] · [山冈家店面][photo-7] · [山冈家味噌拉面][photo-8] · [R&B 酒店入口][photo-9] · [札幌市钟楼][photo-10] · [钟楼夜景][photo-11] · [北大校园 · 路线外][photo-12]
+
+## 连续步行导航
 
 [酒店经北三条广场、大通公园到电视塔][loop-lights] · [电视塔经狸小路到山冈家][loop-food] · [山冈家经酒店到钟楼][loop-bell] · [钟楼回酒店][route-11]
 
@@ -123,10 +129,18 @@
 [info-7]: <https://www.sapporo-chikamichi.jp/about/>
 [info-8]: <https://jrhokkaidonorikae.com/vtime/vtime.php?s=9650&d=20261231>
 [gsi]: <https://maps.gsi.go.jp/development/ichiran.html>
-[photo-1]: <https://ameblo.jp/tkkn223/entry-12891627874.html>
-[photo-2]: <https://www.washingtonhotel.co.jp/rb/sapporo/access/>
+[photo-1]: <https://hapitas.jp/tabihapi/17170/>
+[photo-2]: <https://www.sapporo.travel/night-view-guide/spot/akarenga/>
 [photo-3]: <https://www.sapporo.travel/sightseeing.photolibrary/area/12763/>
-[photo-4]: <https://tabicoffret.com/article/74737/>
+[photo-4]: <https://www.kyoiku-shuppan.co.jp/docs/pages/shakai/photomapping/mapphoto/i/1>
+[photo-5]: <https://www.behance.net/gallery/248687541/HOKKAIDO-Sapporo-2026>
+[photo-6]: <https://ameblo.jp/vej00707/entry-12953586375.html>
+[photo-7]: <https://asahiyama.hatenablog.com/entry/2025/11/11/235500>
+[photo-8]: <https://ameblo.jp/2912towa/entry-12958667807.html>
+[photo-9]: <https://www.washingtonhotel.co.jp/rb/sapporo/access/>
+[photo-10]: <https://tabicoffret.com/article/74737/>
+[photo-11]: <https://www4.city.sapporo.jp/global/english/>
+[photo-12]: <https://costep.open-ed.hokudai.ac.jp/like_hokudai/article/38026>
 
 [info-4]: <https://hotels.ctrip.com/hotels/1005542.html>
 [to-live]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=Sapporo-Link%27s+HALL+%E6%9C%AD%E5%B9%8C%E5%B8%82%E8%A5%BF%E5%8C%BA%E7%90%B4%E4%BC%BC%E4%B8%80%E6%9D%A15%E4%B8%81%E7%9B%AE3-18&travelmode=transit>

@@ -6,7 +6,7 @@
 
 07:30 从 R&B 出发。午餐后视客流上天狗山，18:05 在中央桥看灯，再往龙宫桥方向慢走。19:00 回札幌，19:50 有空再上 JR 塔 T38，21:15 去狸小路女仆咖啡厅。
 
-![船见坂望向港口、雪中企鹅散步、天狗山港灯参考、小樽运河蓝灯](day-03-photos.jpg)
+![船见坂望向港口、雪中企鹅散步、天狗山港灯参考、音乐盒堂本馆、北一硝子三号馆、小樽运河蓝灯、JR 塔 T38 夜景、狸小路女仆咖啡厅](day-03-photos.jpg)
 
 ## 当天安排
 
@@ -100,7 +100,7 @@
 
 [日本国土地理院底图][gsi]，连线仅表示游览顺序，具体路口请点分段导航。
 
-照片来源　[船见坂望向港口][photo-1] · [雪中企鹅散步][photo-2] · [天狗山港灯参考][photo-3] · [小樽运河蓝灯][photo-4]
+照片来源　[船见坂望向港口][photo-1] · [雪中企鹅散步][photo-2] · [天狗山港灯参考][photo-3] · [音乐盒堂本馆][photo-4] · [北一硝子三号馆][photo-5] · [小樽运河蓝灯][photo-6] · [JR 塔 T38 夜景][photo-7] · [狸小路女仆咖啡厅][photo-8]
 
 [五日总览](README.md) · [前一天](day-02.md) · [后一天](day-04.md)
 
@@ -153,7 +153,11 @@
 [photo-1]: <https://travel.interpark.com/tna/products/d57ec25e-b9c4-4f59-9c3f-7c6464441f75>
 [photo-2]: <https://tabiiro.jp/kankou/article/fuyunootarukankou-keshiki/>
 [photo-3]: <https://mirai-note.jp/pickup/man-made/night-view-love>
-[photo-4]: <https://www.klook.com/zh-TW/blog/otaru-travel/>
+[photo-4]: <https://www.gltjp.com/en/article/item/11716/>
+[photo-5]: <https://www.visit-hokkaido.jp/spot/detail_10037.html>
+[photo-6]: <https://www.klook.com/zh-TW/blog/otaru-travel/>
+[photo-7]: <https://www.sapporo.travel/sightseeing.photolibrary/area/area01/10081/>
+[photo-8]: <https://maidreamin.com/shop/detail.html?id=27>
 
 [sam]: <https://www.samurai-curry.com/shop_apia/>
 [ret]: <https://jrhokkaidonorikae.com/vtime/vtime.php?s=2820&d=20270102>
