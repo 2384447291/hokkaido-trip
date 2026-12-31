@@ -2,7 +2,7 @@
 
 **2026 年 12 月 31 日至 2027 年 1 月 4 日**　·　3 人　·　札幌连住 4 晚
 
-[手机网页版](https://2384447291.github.io/hokkaido-trip/index.html?v=20270101-city)　·　[从第 1 天开始](day-01.md)　·　[错峰与夜游 PDF](北海道五日错峰与泡汤_小樽夜游版.pdf)　·　[六页导航 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[Trip.com 三间房][stay]　·　[携程][ctrip]　·　[酒店地图][hotelmap]
+[手机网页版](https://2384447291.github.io/hokkaido-trip/index.html?v=20270101-short)　·　[从第 1 天开始](day-01.md)　·　[错峰与夜游 PDF](北海道五日错峰与泡汤_小樽夜游版.pdf)　·　[六页导航 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[Trip.com 三间房][stay]　·　[携程][ctrip]　·　[酒店地图][hotelmap]
 
 **住宿已预订**　[华盛顿 R&B 酒店札幌北 3 西 2][hotelmap]，札幌市中央区北 3 条西 2 丁目 1-30。12 月 31 日入住，1 月 4 日退房。三人连住四晚，全程不换酒店。
 
@@ -10,12 +10,12 @@
 
 日本时间比深圳、香港快 1 小时。
 
-**前三晚**　[12/31 21:30 札幌夜游、山冈家与钟楼跨年][sapporo-night]　·　[1/1 21:35 薄野普通摩天轮][wheel]　·　[1/2 21:15 maidreamin 狸小路女仆咖啡厅][maid]　·　[咖啡厅订位][book]
+**前三晚**　[12/31 21:30 札幌夜游、山冈家与钟楼跨年][sapporo-night]　·　[1/1 19:30 薄野普通摩天轮][wheel]　·　[1/2 21:15 maidreamin 狸小路女仆咖啡厅][maid]　·　[咖啡厅订位][book]
 
 | 日期 | 路线 | 主要安排 |
 |---|---|---|
 | [D1　12 月 31 日 · 周四](day-01.md) | 深圳 → 香港 → 新千岁 → 札幌 | 21:30 从 R&B 出发，经北三条广场、大通公园和电视塔。22:15 狸小路山冈家吃味噌拉面，00:00 札幌市钟楼听钟，00:15 回酒店 |
-| [D2　1 月 1 日 · 周五](day-02.md) | 札幌 → 中岛公园 → 圆山 → 啤酒园 → 薄野 | 07:30 出门去二条市场吃海鲜丼，中岛公园玩雪，11:25 圆山天妇罗午餐。圆山动物园、北海道神宫初诣，18:35 白杨馆问位（未订），21:35 薄野摩天轮 |
+| [D2　1 月 1 日 · 周五](day-02.md) | 札幌 → 中岛公园 → 圆山 → 啤酒园 → 薄野 | 07:30 出门去二条市场吃海鲜丼，中岛公园玩雪，11:25 圆山天妇罗午餐。动物园 60 分钟，神宫参拜 30 分钟，排队另留 30 分钟。17:00 白杨馆晚餐（未订），19:30 薄野摩天轮 |
 | [D3　1 月 2 日 · 周六](day-03.md) | 札幌 → 小樽 → 札幌 | 船见坂、水族馆、寿司。13:15 天狗山只坐不拥挤的班次。音乐盒堂、堺町通、旧手宫线，17:00 晚饭，18:05 中央桥往龙宫桥。19:00 回札幌，19:50 JR 塔 T38 可选，21:15 狸小路女仆咖啡厅 |
 | [D4　1 月 3 日 · 周日](day-04.md) | 札幌 → 旭川 → 旭岳 → 札幌 | 旭岳雪景，回札幌争取 18:45 吃大丸自助餐，20:20 泡 JR 塔日航温泉。约好车且确认接待后可改泡山里的湧駒荘 |
 | [D5　1 月 4 日 · 周一](day-05.md) | 札幌 → 新千岁 → 香港 → 深圳 | 08:15 退房，在酒店寄存行李。友都八喜和东急购物，10:20 离店，10:30 回酒店取箱，11:00 坐 JR 去机场 |
@@ -29,8 +29,8 @@
 - [ ] 12 月 31 日出门带房卡。22:15 [山冈家味噌拉面][night-miso]，23:00 至次日 01:00 [札幌市钟楼免费开放][night-clock]。
 - [ ] [札幌・富良野区域四日券][pass]，持非日本护照预购每人约 457 元。12 月 31 日至 1 月 3 日使用
 - [ ] 1 月 1 日出门前确认每人 Suica 余额。07:30 步行去[大磯本店][morning]，元旦二号和三号店休息。[本店营业公告][market-jan]
-- [ ] 1 月 1 日 10:00 起问啤酒园 0570-098-346。查询时[白杨馆一楼][poplar]三人 19:00、19:30 都没网位。晚餐网订 14:30 截止。若[园区][bbq]无位，改去薄野[花尻烤羊肉][hanajiri]。
-- [ ] 1 月 1 日晚查 [NORIA 普通摩天轮][wheel] 元旦营业及风况，21:35 到 NORBESA 七楼。
+- [ ] 1 月 1 日 10:00 起问啤酒园 0570-098-346。先问[白杨馆一楼][poplar] 17:00 三人位，尚未确认。晚餐网订 14:30 截止。若[园区][bbq]无位，改去薄野[花尻烤羊肉][hanajiri]。
+- [ ] 1 月 1 日晚查 [NORIA 普通摩天轮][wheel] 元旦营业及风况，19:30 到 NORBESA 七楼。
 - [ ] 1 月 2 日 21:15 [maidreamin 札幌狸小路店][maid]，核对新年营业、夜间收费及[三人位][book]。
 - [ ] 1 月 2 日提前买[小樽水族馆电子票][aq]，核对[企鹅场次][otaru]。11:50 约车去寿司屋通。天狗山及 [JR 塔 T38][t38] 现场看客流再决定
 - [ ] 1 月 3 日 [JR 指定席][jr]，三人尽早订 07:13 Lilac 3 号和 17:00 Lilac 34 号。到日本后领取座位票
@@ -131,11 +131,11 @@
 [sapporo-night]: <https://2384447291.github.io/hokkaido-trip/#day-1>
 [night-miso]: <https://www.google.com/maps/dir/?api=1&destination=%E5%91%B3%E5%99%8C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%B1%B1%E5%B2%A1%E5%AE%B6%20%E7%8B%B8%E5%B0%8F%E8%B7%AF4%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82&destination_place_id=ChIJw5l9OiEpC18RKHBUFh8N7aI&travelmode=walking>
 [night-clock]: <https://sapporoshi-tokeidai.jp/blog/?topics=20261231>
-[jan-guide]: <https://2384447291.github.io/hokkaido-trip/?v=20270101-city#day-2>
+[jan-guide]: <https://2384447291.github.io/hokkaido-trip/?v=20270101-short#day-2>
 [morning]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4%20%E5%A4%A7%E7%A3%AF%20%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%973%E6%9D%A1%E6%9D%B12%E4%B8%81%E7%9B%AE&travelmode=walking>
 [to-pass]: <https://www.google.com/maps/dir/?api=1&origin=42.920439%2C141.364629&destination=%E6%BB%9D%E9%87%8E%E5%B3%A0+%E3%83%90%E3%82%B9%E5%81%9C+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA%E6%BB%9D%E9%87%8E&waypoints=42.921060%2C141.363768%7C%E7%9C%9F%E9%A7%92%E5%86%85%E6%BB%9D%E9%87%8E%E9%9C%8A%E5%9C%92+%E3%83%A2%E3%82%A2%E3%82%A4%E5%83%8F+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8D%97%E5%8C%BA%E6%BB%9D%E9%87%8E2&travelmode=walking>
 [food-map]: <https://www.google.com/maps/dir/?api=1&destination=%E3%81%B5%E3%81%8F%E4%BA%AD%20%E6%AB%82%E6%A2%AF%E6%A5%BC%20MARUYAMA%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%971%E6%9D%A1%E8%A5%BF27%E4%B8%81%E7%9B%AE1-1%20%E3%83%9E%E3%83%AB%E3%83%A4%E3%83%9E%E3%82%AF%E3%83%A9%E3%82%B93F&travelmode=walking>
 [hanajiri]: <https://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%976%E6%9D%A1%E8%A5%BF6%E4%B8%81%E7%9B%AE6-15&travelmode=walking>
 [market-jan]: <https://ohiso.jp/news/post/554/>
-[south-guide]: <https://2384447291.github.io/hokkaido-trip/?v=20270101-city#day-2-takino>
+[south-guide]: <https://2384447291.github.io/hokkaido-trip/?v=20270101-short#day-2-takino>
 [park-city]: <https://www.sapporo-park.or.jp/nakajima/?page_id=8034>
