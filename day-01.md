@@ -4,21 +4,21 @@
 
 **12 月 31 日 · 周四**　札幌 R&B → 大通 → 狸小路 → 市钟楼
 
-21:30 带房卡从酒店出发，22:15 吃山冈家，零点听钟，00:15 回酒店。全程步行。点时间表里的地名，从当前位置导航。等面超过 10 分钟，吃完直接去钟楼。
+21:30 从酒店出发，22:15 吃山冈家，零点听钟，00:15 回酒店。全程步行，记得带房卡。等位超过 10 分钟，吃完直接去钟楼。
 
 ## 当天安排
 
 | 当地时间 | 地点与活动 | 怎么走、看什么 |
 |---|---|---|
-| 21:30 | [R&B 酒店出发][walk-hotel] | 带房卡和手套。沿北 3 条往西，过札幌站前通，朝红砖楼走。 |
+| 21:30 | [R&B 酒店 → 北三条广场][walk-red] | 带房卡和手套。沿北 3 条往西，过札幌站前通，朝红砖楼走。 |
 | 21:35 – 21:42 | [北三条广场 · 红砖厅舍][walk-red] | 站在广场中间拍旧道厅正面。21:42 折回站前通，向南走约 8 分钟。 |
 | 21:50 | [大通公园西 3 丁目][walk-park] | 进公园向左转，朝电视塔走，隔着雪地拍全景。 |
 | 21:57 – 22:00 | [札幌电视塔外观][walk-tower] | 看塔身上的数字钟。22:00 沿创成川西侧向南走约 8 分钟。 |
 | 22:08 | [狸小路 1 丁目入口][walk-arcade] | 认红白拱门「狸小路１」，沿拱廊向西穿过 2、3 丁目，到 4 丁目找面店。 |
 | 22:15 – 22:45 | [夜宵 · 味噌ラーメン山岡家][walk-miso] | 狸小路 4 丁目店，找写着「味噌ラーメン」的招牌。点「札幌味噌ラーメン」，含税 890 日元，约 37 元。 |
-| 22:45 – 23:05 | [步行回 R&B 暖身][walk-hotel] | 沿站前通向北，过大通公园，到北 3 条向东。等面超过 10 分钟就跳过这段，饭后[直接去钟楼][walk-clock]。 |
+| 22:45 – 23:05 | [步行回 R&B 暖身][walk-hotel] | 沿站前通向北，过大通公园，到北 3 条向东。等位超过 10 分钟就跳过这段，饭后[直接去钟楼][walk-clock]。 |
 | 23:10 – 23:17 | [酒店 → 札幌市钟楼][walk-clock] | 从酒店向南走约 7 分钟，到北 1 条西 2 丁目，找屋顶带圆钟的白色木楼。 |
-| 23:17 – 00:05 | [札幌市钟楼 · 零点听钟][walk-clock] | 今晚 23:00 至次日 01:00 免费开放。队长就留在外面，00:00 听 12 声钟响。 |
+| 23:17 – 00:05 | [札幌市钟楼 · 零点听钟][walk-clock] | 今晚 23:00 至次日 01:00 免费开放。排队人多就留在外面，00:00 听 12 声钟响。 |
 | 00:05 – 00:15 | [钟楼 → R&B 酒店][walk-hotel] | 沿原路向北走 7–10 分钟，找便利店旁绿色 R&B 招牌。午夜后用房卡开门。 |
 
 ## 分段导航
@@ -36,7 +36,7 @@
 5. [狸小路 1 丁目 → 山冈家味噌拉面][walk-miso]　**步行约 7 分钟**
    沿拱廊向西走到 4 丁目，认准味噌专门店。
 6. [山冈家 → R&B 酒店][walk-hotel]　**步行约 20 分钟**
-   沿站前通向北。若等面超过 10 分钟，饭后直接点下方「去钟楼」。
+   沿站前通向北。若等位超过 10 分钟，饭后直接走下一段去钟楼。
 7. [去钟楼 · 从酒店或面店出发][walk-clock]　**酒店约 7 分钟，面店约 15–20 分钟**
    认准北 1 条西 2 丁目的「札幌市時計台」。
 8. [钟楼 → R&B 酒店][walk-hotel]　**步行约 7–10 分钟**
@@ -51,10 +51,15 @@
 - **夜宵**　[味噌ラーメン山岡家 狸小路4丁目店][miso-shop] 营业至次日 02:00。[看菜单][miso-food] · [年末年始营业公告][miso-news]
 - **零点听钟**　[钟楼跨年公告][info-3]。不用赶地铁，散场后直接步行回酒店。
 - **四晚住宿已预订**　华盛顿 R&B 酒店札幌北 3 西 2，1 月 4 日退房。入住时出示订单和护照，核对房型、费用及住宿税是否已含。
+
+[酒店图解][access] · [夜间回酒店][faq]
+
+## 抵达与取票说明
+
 - 持非日本护照可预购札幌・富良野四日券，每人 约 457 元，12 月 31 日至 1 月 3 日用。提前预约 1 月 3 日往返旭川的指定席，以实际余票为准。
 - 新千岁机场站的外国旅客服务处旁有一台[护照读取售票机][passqr]（07:00–22:00）。JR 东日本官网订单、2026 年 10 月 20 日起签发且带「日本旅行」标志的电子兑换证可自助取券。纸质兑换证和 JTRweb 电子兑换证走人工柜台。三人带齐护照原件，取券时一并核对旭川往返座位票。
 
-[酒店图解][access] · [夜间回酒店][faq] · [札幌・富良野周游券][info-2]
+[札幌・富良野周游券][info-2]
 
 ## 抵达札幌前的原计划
 
@@ -71,7 +76,11 @@
 
 ## 路线示意
 
-[北三条广场][walk-red] → [大通公园][walk-park] → [电视塔][walk-tower] → [狸小路][walk-arcade] → [味噌拉面][walk-miso] → [酒店][walk-hotel] → [钟楼][walk-clock] → [酒店][walk-hotel]
+照片来源　[R&B 酒店外观][photo-2] · [站前通灯树][photo-3] · [札幌市钟楼][photo-4]
+
+## 步行路线图
+
+[酒店经北三条广场、大通公园到电视塔][loop-lights] · [电视塔经狸小路到山冈家][loop-food] · [山冈家经酒店到钟楼][loop-bell] · [钟楼回酒店][route-11]
 
 [五日总览](README.md) · [后一天](day-02.md)
 
@@ -133,7 +142,10 @@
 [walk-tower]: <https://www.google.com/maps/dir/?api=1&destination=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94&travelmode=walking>
 [walk-arcade]: <https://www.google.com/maps/dir/?api=1&destination=%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97%201%E4%B8%81%E7%9B%AE%20%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
 [walk-miso]: <https://www.google.com/maps/dir/?api=1&destination=%E5%91%B3%E5%99%8C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%B1%B1%E5%B2%A1%E5%AE%B6%20%E7%8B%B8%E5%B0%8F%E8%B7%AF4%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82&destination_place_id=ChIJw5l9OiEpC18RKHBUFh8N7aI&travelmode=walking>
-[walk-clock]: <https://www.google.com/maps/dir/?api=1&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0&destination_place_id=ChIJaeuzPAApC18RrU04Bizo6Ew&travelmode=walking>
+[walk-clock]: <https://www.google.com/maps/dir/?api=1&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0&travelmode=walking>
 [miso-shop]: <https://www.yamaokaya.com/shops/6109/>
 [miso-food]: <https://www.yamaokaya.com/menus/miso/>
 [miso-news]: <https://www.yamaokaya.com/news/?news_dis=miso>
+[loop-lights]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94&waypoints=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8C%973%E6%9D%A1%E5%BA%83%E5%A0%B4+%E3%82%A2%E3%82%AB%E3%83%97%E3%83%A9%7C%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92+%E8%A5%BF3%E4%B8%81%E7%9B%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking>
+[loop-food]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94&destination=%E5%91%B3%E5%99%8C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%B1%B1%E5%B2%A1%E5%AE%B6+%E7%8B%B8%E5%B0%8F%E8%B7%AF4%E4%B8%81%E7%9B%AE%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82&waypoints=%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97+1%E4%B8%81%E7%9B%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=walking&destination_place_id=ChIJw5l9OiEpC18RKHBUFh8N7aI>
+[loop-bell]: <https://www.google.com/maps/dir/?api=1&origin=%E5%91%B3%E5%99%8C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%B1%B1%E5%B2%A1%E5%AE%B6+%E7%8B%B8%E5%B0%8F%E8%B7%AF4%E4%B8%81%E7%9B%AE%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82&destination=%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0&waypoints=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking&origin_place_id=ChIJw5l9OiEpC18RKHBUFh8N7aI>

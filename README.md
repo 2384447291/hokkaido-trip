@@ -2,7 +2,7 @@
 
 **2026 年 12 月 31 日至 2027 年 1 月 4 日**　·　3 人　·　札幌连住 4 晚
 
-[手机网页版](https://2384447291.github.io/hokkaido-trip/index.html?v=20261218-otaru)　·　[从第 1 天开始](day-01.md)　·　[错峰与夜游 PDF](北海道五日错峰与泡汤_小樽夜游版.pdf)　·　[六页导航 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[Trip.com 三间房][stay]　·　[携程][ctrip]　·　[酒店地图][hotelmap]
+[手机网页版](https://2384447291.github.io/hokkaido-trip/index.html?v=20261231-2130)　·　[从第 1 天开始](day-01.md)　·　[错峰与夜游 PDF](北海道五日错峰与泡汤_小樽夜游版.pdf)　·　[六页导航 PDF](北海道五日自由行_旭岳与夜景.pdf)　·　[机票][air]　·　[Trip.com 三间房][stay]　·　[携程][ctrip]　·　[酒店地图][hotelmap]
 
 **住宿已预订**　[华盛顿 R&B 酒店札幌北 3 西 2][hotelmap]，札幌市中央区北 3 条西 2 丁目 1-30。12 月 31 日入住，1 月 4 日退房。三人连住四晚，全程不换酒店。
 
@@ -76,7 +76,7 @@
 
 打开当天文件，点击铅笔图标编辑表格，预览后点 **Commit changes** 提交。其他人刷新后就能看到更新。分开编辑不同日期，可以减少同时修改同一段文字时的冲突。
 
-12 月 31 日晚以 [21:30 版步行路线][sapporo-night] 为准，旧版 PDF 和配图未更新。日程以每天的 Markdown 文件为准，预算和预订进度统一改在本页。手机网页版会尝试从 GitHub 同步。要离线查看，请提前[下载单文件网页](https://raw.githubusercontent.com/2384447291/hokkaido-trip/main/index.html)并保存成 index.html，或保存错峰手册和六页导航 PDF。地图导航和实时运行信息需联网。离线网页、PDF 和配图需单独更新。
+12 月 31 日晚以 [21:30 版步行路线][sapporo-night] 为准，旧版 PDF 仍为原计划。日程以每天的 Markdown 文件为准，预算和预订进度统一改在本页。手机网页版会尝试从 GitHub 同步。要离线查看，请提前[下载单文件网页](https://raw.githubusercontent.com/2384447291/hokkaido-trip/main/index.html)并保存成 index.html，或保存错峰手册和六页导航 PDF。地图导航和实时运行信息需联网。离线网页、PDF 和配图需单独更新。
 
 [air]: <https://hk.trip.com/flights/showfarefirst?dcity=hkg&acity=spk&ddate=2026-12-31&rdate=2027-01-04&triptype=rt&class=y&quantity=3&curr=CNY>
 [stay]: <https://hk.trip.com/hotels/detail/?cityEnName=Sapporo&cityId=641&hotelId=1005542&checkIn=2026-12-31&checkOut=2027-01-04&adult=3&crn=3&curr=CNY>
