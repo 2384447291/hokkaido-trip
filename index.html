@@ -116,6 +116,20 @@ dialog{width:min(94vw,820px);border:0;border-radius:16px;padding:13px;background
 .day-pick a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:42px;color:#355359;font-weight:650;line-height:1.4;font-size:.91rem;text-decoration:none;border-radius:7px;padding:5px}
 .day-pick a[aria-current]{color:#fff;background:#006966}
 .day-pick a:focus-visible{outline:3px solid #bb6824}
+
+.sea-status{margin:14px 0 5px;border-left:4px solid #a84313;padding:12px 14px;background:#fff5e6;color:#64340f;border-radius:6px;line-height:1.6;font-size:.93rem}
+.sea-status p,.sea-alt p{margin:4px 0 8px;line-height:1.65}
+.sea-status .tools{margin:6px 0 0;gap:6px}
+.sea-status .tag{background:#fff;border:1px solid #e3ccae}
+.sea-track{margin:12px 0 22px;padding:0 4px}
+.sea-track>a{display:grid;grid-template-columns:4.7em minmax(0,1fr);text-decoration:none;color:#103041}
+.sea-track time{color:#006966;font-weight:bold;font-size:.91em}
+.sea-track b,.sea-track small{grid-column:2;padding:0 0 0 14px;border-left:2px solid #aacdca;line-height:1.55}
+.sea-track small{color:#49616b;padding-bottom:10px}
+.sea-track b{position:relative}
+.sea-track b:before{content:'';position:absolute;top:.38em;left:-6px;background:#007571;width:10px;height:10px;border-radius:50%}
+.sea-track a:last-child>*{border-color:transparent}
+.sea-track a:hover b{text-decoration:underline}
 </style></head><body>
 <header class="hero" id="hero"><img id="cover" alt="小樽运河冬夜"><div class="wrap"><div class="brand">HOKKAIDO　/　WINTER</div><h1>北海道冬日五日行</h1><p>2026.12.31 — 2027.01.04　 ·　 3 人同行</p></div></header>
 <nav aria-label="行程日期"><div id="tabs" class="wrap"></div></nav>
@@ -180,10 +194,13 @@ const raw='https://raw.githubusercontent.com/2384447291/hokkaido-trip/main/';
 const reset=()=>{checks.length=expenses.length=days.length=0};
 const onSouth=()=>location.hash==='#day-2-takino';
 const southDay=dayData(seed.takino.text);
-const whichDay=i=>i===2&&onSouth()?southDay:days[i-1];
+const onCoast=()=>location.hash==='#day-3-winter';
+const otaruCoast=dayData("[五日总览](README.md) · 1 月 2 日体验路线\n\n# D3　雪海列车、玻璃手作与天狗山\n\n**1 月 2 日 · 周六**　札幌 → 小樽築港 → 小樽 → 札幌\n\n往小樽坐右边。过钱函后，窗外就是石狩湾。到小樽筑港下车，进连廊看雪港，再去做玻璃珠。下午看山顶直播决定上山，傍晚沿运河看蓝灯。\n\n## 当天安排\n\n| 时间 | 行程 | 具体走法 |\n| --- | --- | --- |\n| 07:30 – 08:10 | [酒店吃热早餐][breakfast] | R&B 早餐有咖喱、热汤和现烤面包，成人 800 日元，房费已含就不用另付。先查[JR 运行][jr]和[小樽预警][weather]。札幌至小樽已预告每小时取消 1–2 班。 |\n| 08:10 – 08:30 | [酒店 → JR 札幌站南口][route-1] | 从北 3 条沿街向北走，进 JR 站。拿四日券走 JR 闸机，别刷 Suica。看电子屏，选停小樽築港的小樽方向列车，目标 09:45–10:00 抵达。 |\n| 08:30 – 10:00 | [札幌 → 小樽築港 · 右侧看海][sp] | 含候车时间。**按列车前进方向坐右侧**。过銭函（钱函）就准备拍，朝里附近有机会看到沿海积雪和石狩湾。车窗起雾或雪太密时能见度会下降。**若到筑港已过 10:15 或下一班去小樽的车要等很久，留在车上[直达小樽][op]。** |\n| 10:00 – 10:30 | [Wing Bay · 海景长椅][pw] | JR 小樽築港出闸，跟「ウイングベイ小樽」连廊走。**3 番街 4F ウェーブストリート** 有看石狩湾和船只的长椅。馆方[新年公告][wing]写明 10:00 开门。只走室内，留足回站时间。 |\n| 10:30 – 11:00 | [小樽築港 → 小樽站][po] | [沿连廊回站][wp]，用四日券再进站，往小樽坐普通车 **2 站**，南小樽 → 小樽。到站晚于 11:10 就[先去午餐][oc]，保留下午的车。 |\n| 11:00 – 12:05 | [大正硝子 · 三人各做一颗玻璃珠][og] | 从小樽站走约 15–20 分钟。到「とんぼ玉館」先问能否 **12:10 前做完三颗，16:30 回来取**。不接预约，每人 1,500 日元起，一次一人约 15 分钟。挑颜色、选纹样，在老师指导下绕玻璃。约 40 分钟冷却，不用留店等。若排队就跳过。打烊前务必回店取件。 |\n| 12:05 – 13:15 | [三角市场 · 滝波食堂][gl] | 步行上坡回车站旁的三角市场。店方确认 1 月 2 日 08:00–16:00，门口机器取号。推荐自选三拼海鲜丼，想吃热的点烤鱼定食。**12:35 还没入座**就换[小樽站内なると屋][pin-r]买炸鸡，[新年营业表][chicken]。 |\n| 13:15 – 13:30 | [小樽站前 · 找中央巴士 ④][lb] | 先看[缆车状态及山顶直播][live]。运行、能看清港口、到山脚排队预计不超过 20 分钟再上。停运、画面全白或风雪加剧就留市内，走下方的室内路线。缆车停运时不指望直达车。 |\n| 13:30 – 13:45 | [直行 9 路 → 天狗山山脚][bm] | [13:30 直行班次][tripup]一站到底。上下车各刷同一张 Suica，不取整理券。错过可坐 13:40 普通 9 路，13 站，约 14:00 到。到站再次确认运营情况再购票。 |\n| 13:45 – 14:15 | [山脚雪乐园 · 雪圈或雪橇][park] | 看当天「スノーパーク」是否开放。入场免费，山脚售票机租雪橇每小时 500 日元，雪圈 1,000 日元。三人轮流拍滑下来的视频。**没有开、上山开始排队或到得晚，直接跳过玩雪。** |\n| 14:15 – 15:15 | [天狗山 · 摸天狗鼻、看面具][mask] | 冬季观光缆车往返 2,000 日元。到山顶先在开放区看雪城和海港。进屋找「鼻なで天狗さん」摸鼻许愿，再到天狗の館挑出最好笑的一张面具，看看天狗故事投影。**不进雪道，不沿公路步行上下山。** |\n| 15:15 – 15:55 | [排队下山 · 留出候车时间][hours] | 争取坐 15:24 或 15:36 下行，队长就更早排。正常每 12 分钟一班。1 月 2 日末上 16:48、末下 17:00。遇临时调整听从工作人员指引。 |\n| 16:07 – 16:18 | [9 路回程 → 本局前][mh] | 山脚乘[小樽駅前方向][tripdown]，上下车刷 Suica。第 9 站「稲穂十字街」后按铃，**第 10 站「本局前」下车**。错过坐 16:37，同站约 16:48 下。晚点先取件，缩短运河停留。若巴士停开，请工作人员协助叫车到工房。 |\n| 16:18 – 16:35 | [步行取件 → 浅草桥][hg] | 沿坡朝运河方向走，取齐三颗玻璃珠，再[走去浅草桥][ga]。没做手作就[从本局前直接去浅草桥][bc]。若风雪太大，取件后直接[回站][pin-o]。 |\n| 16:35 – 16:55 | [小樽运河蓝灯 · 浅草桥 → 中央桥][ac] | 沿开放的运河步道走这一段。三个人一人拿一颗玻璃珠，借蓝灯做背景合照。不要往码头或防波堤延伸。 |\n| 16:55 – 18:45 | [中央桥 → 小樽站 → 札幌][co] | 沿中央通上坡约 15–20 分钟。用四日券坐[实际开往札幌的 JR][os]。预留等车时间，有车就走，晚点不赶夜场。 |\n| 19:00 左右 | [薄野 · 花尻成吉思汗烤肉][go-lamb] | [JR 札幌站转南北线][sd]，地铁札幌 N06 刷 Suica 进站，往真駒内坐 2 站，大通 → 薄野 N08，刷出再[步行到 6 条店][dj]。1 月 2 日门店有营业安排，三个人未订位。电话 011-552-3440。吃完可[直接回酒店][jb]。 |\n| 21:15 · 可选 | [狸小路 maidreamin][jt] | 还有体力再去，先看[店铺][maid]和[订位页面][book]，未预订。离店[步行回酒店][from-maid]。 |\n\n## 分段导航\n\n1. [酒店 → JR 札幌站南口][route-1] **步行约 10–15 分钟**\n   由北 3 条往北，进 JR 札幌站。看小樽方向的发车屏。\n2. [札幌 → 小樽築港][sp] **JR 四日券 · 约 30–50 分钟**\n   确认停靠小樽築港。靠前进方向右侧坐，銭函后看窗外。\n3. [小樽築港 → Wing Bay][pw] **室内连廊约 10–15 分钟**\n   出闸跟ウイングベイ小樽，沿馆内指引到 3 番街 4 楼。\n4. [Wing Bay → 小樽築港][wp] **原路步行约 10–15 分钟**\n   经连廊回 JR。先确认下一班开往小樽的列车。\n5. [小樽築港 → 小樽][po] **JR 四日券 · 普通车 2 站**\n   南小樽 → 小樽，约 6–10 分钟，不含等车。\n6. [小樽站 → 大正硝子とんぼ玉館][og] **步行约 15–20 分钟**\n   沿中央通下坡，右转往色内 1 丁目 1-6。认准とんぼ玉館。\n7. [玻璃工房 → 三角市场滝波食堂][gl] **步行约 15–20 分钟**\n   往车站方向上坡，进三角市场后在店门口取号。\n8. [三角市场 → 站前巴士总站][lb] **步行约 5 分钟**\n   小樽站正对面，找中央巴士 ④ 天狗山。\n9. [小樽站前 ④ → 天狗山][bm] **直行 9 路 · 1 站 · Suica**\n   计划 13:30 发，13:45 到。看车头「直行」，普通 9 路中途会停。\n10. [天狗山 → 本局前][mh] **9 路 · 10 站 · Suica**\n   16:07 往小樽駅前，稲穂十字街后按铃，约 16:18 下。\n11. [本局前 → 玻璃工房取件][hg] **步行约 5–10 分钟**\n   取三人的成品。没做手作，直接往浅草桥走。\n12. [玻璃工房 → 浅草桥][ga] **步行约 5 分钟**\n   前往浅草橋街園。风雪大或步道封闭就回站。\n13. [浅草桥 → 中央桥][ac] **步行拍照约 20 分钟**\n   沿蓝灯水道走到中央桥即可。\n14. [中央桥 → 小樽站][co] **步行约 15–20 分钟**\n   沿中央通向内陆上坡，直抵 JR 车站。\n15. [小樽 → 札幌][os] **JR 四日券 · 约 35–55 分钟**\n   乘当时实际运行的札幌方向列车，直达。\n16. [札幌 → 薄野站][sd] **南北线 · 2 站 · Suica**\n   JR 出闸，跟绿色 N 线标志，地铁札幌 N06 往真駒内，经大通到すすきの N08。\n17. [薄野站 → 花尻 6 条店][dj] **步行约 8–12 分钟**\n   南 6 条西 6 丁目，认准「すすきの6条店」。\n18. [花尻 → 狸小路女仆咖啡厅][jt] **可选 · 步行约 10–15 分钟**\n   三人未订位，确认店铺营业与余位再过去。\n19. [狸小路 → 酒店][from-maid] **步行约 20–25 分钟**\n   沿站前通向北走，北 3 条右转。\n20. [札幌站 → 酒店][route-16] **晚归备用 · 步行约 10 分钟**\n   如果返程晚点，直接从南口回酒店。\n\n## 出发前确认\n\n- **雪海怎么看**　[小樽预警][weather]有大浪风险。看海选车窗和[筑港室内长椅][sea]。不在朝里下车找海滩，不走防波堤、不进铁路范围。强风雪导致[JR][jr]停运就取消跨城段。\n- **能否走一程**　[雪场须知][park]禁止沿雪道徒步上山，[山顶公路][road]冬季封闭。普通游客的冬季徒步上下路线未核实。[冬季票表][hours]只列往返。先看[山顶直播][live]，上山后只走开放区域。\n- **山上看不清时**　午饭后留市区，早上没做手作就[去工房][og]。做完、或已做好待取，步行去[音乐盒堂 2 号馆][gg]，从车站也可[直达 2 号馆][bz]。看[15:00 免费古董管风琴演奏][music]，约 15 分钟。回程[取玻璃珠][zg]，再走[运河蓝灯段][blue]。\n- **手作取件**　[玻璃珠制作说明][glass]、[年始营业表][ny]。1 月 2 日店铺计划 09:00–18:00，体验名额以现场为准。若交通不稳，别留下未取的作品，优先放弃手作。\n- **交通和用餐**　[小樽中央巴士 IC 卡][ic]上下各刷一次。两段车约 480 日元，加札幌地铁建议卡里留 1,500 日元。缆车、手作及餐费另算。[巴士运行][bus] · [9 路时刻][buspdf] · [滝波取号][lunch] · [花尻营业表][lamb-hours]。\n\n## 路线示意\n\n照片来源　[天狗山港湾 · 夜色参考][photo-3] · [小樽运河蓝灯][photo-6] · [狸小路女仆咖啡厅][photo-8]\n\n[maid]: \u003chttps://maidreamin.com/shop/detail.html?id=27>\n[book]: \u003chttps://leo.tottokun.com/ownedmedia/ownedmedia_immediately_s/CKL0YjSrg4kU3Jp>\n[from-maid]: \u003chttps://www.google.com/maps/dir/?api=1&origin=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE10-2+%E6%B8%85%E6%B0%B4%E3%83%93%E3%83%AB6F&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>\n[route-16]: \u003chttps://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8D%97%E5%8F%A3&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>\n[route-1]: \u003chttps://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>\n[go-lamb]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%976%E6%9D%A1%E8%A5%BF6%E4%B8%81%E7%9B%AE6-15&travelmode=walking>\n[lamb-hours]: \u003chttps://miyoshino-sapporo.jp/hanajiri-jingisukan/image/hanajiri_2026_12-2027_1.pdf>\n[lamb-info]: \u003chttps://miyoshino-sapporo.jp/hanajiri-jingisukan/>\n[breakfast]: \u003chttps://www.washingtonhotel.co.jp/rb/sapporo/breakfast/>\n[jr]: \u003chttps://www3.jrhokkaido.co.jp/webunkou/senku.html?id=07>\n[bus]: \u003chttps://www.chuo-bus.co.jp/support/stop/>\n[weather]: \u003chttps://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120300&lang=ja>\n[sea]: \u003chttps://www.visit-hokkaido.jp/spot/detail_10114.html>\n[wing]: \u003chttps://wingbay-otaru.co.jp/news/2026%E5%B9%B4-2027%E5%B9%B4%E3%80%80%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93/>\n[glass]: \u003chttps://www.otaruglass.com/service-page/otaru-tombodama-experience>\n[ny]: \u003chttps://otaru.gr.jp/wp-content/uploads/2026/12/028effba68e4cd19789924751550341e-2.pdf#page=4>\n[lunch]: \u003chttps://otaru-takinami.com/fr/5>\n[chicken]: \u003chttps://www.naruto-ya.com/news/20261225.html>\n[tripup]: \u003chttps://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604618&datetime=2027-01-02T13:30:00&node=00300075&operation=82ac001b&stop-no=1>\n[tripdown]: \u003chttps://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604619&datetime=2027-01-02T16:07:00&node=00300239&operation=805c0049&stop-no=1>\n[buspdf]: \u003chttps://www.chuo-bus.co.jp/feature/dia-winter2026/pdf/otaru_E.pdf>\n[live]: \u003chttps://tenguyama.ckk.chuo-bus.co.jp/>\n[hours]: \u003chttps://tenguyama.ckk.chuo-bus.co.jp/hours-and-fees/>\n[mask]: \u003chttps://tenguyama.ckk.chuo-bus.co.jp/sacred/>\n[park]: \u003chttps://tenguyama.ckk.chuo-bus.co.jp/winter/>\n[road]: \u003chttps://www.city.otaru.lg.jp/docs/2026102900022/>\n[music]: \u003chttps://www.otaru-orgel.co.jp/antique-orgel>\n[blue]: \u003chttps://otaru.gr.jp/citizen/winter-bluecanal-2026>\n[ic]: \u003chttps://www.chuo-bus.co.jp/information/images/1403240949.pdf>\n[pin-s]: \u003chttps://www.google.com/maps/dir/?api=1&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>\n[pin-p]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E7%AF%89%E6%B8%AF%E9%A7%85&travelmode=transit>\n[pin-w]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%99%E3%82%A4%E5%B0%8F%E6%A8%BD+3%E7%95%AA%E8%A1%97&travelmode=walking>\n[pin-o]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>\n[pin-g]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6&travelmode=walking>\n[pin-l]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>\n[pin-b]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&travelmode=walking>\n[pin-m]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit>\n[pin-h]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>\n[pin-a]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking>\n[pin-c]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B&travelmode=walking>\n[pin-z]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0&travelmode=walking>\n[pin-r]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%81%AA%E3%82%8B%E3%81%A8%E5%B1%8B+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%BA%97&travelmode=walking>\n[pin-d]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit>\n[pin-j]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97&travelmode=walking>\n[pin-t]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93+%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97&travelmode=walking>\n[pin-rb]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2&travelmode=walking>\n[sp]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E7%AF%89%E6%B8%AF%E9%A7%85&travelmode=transit&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>\n[pw]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%99%E3%82%A4%E5%B0%8F%E6%A8%BD+3%E7%95%AA%E8%A1%97&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E7%AF%89%E6%B8%AF%E9%A7%85>\n[wp]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E7%AF%89%E6%B8%AF%E9%A7%85&travelmode=walking&origin=%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%99%E3%82%A4%E5%B0%8F%E6%A8%BD+3%E7%95%AA%E8%A1%97>\n[po]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit&origin=%E5%B0%8F%E6%A8%BD%E7%AF%89%E6%B8%AF%E9%A7%85>\n[og]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>\n[gl]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking&origin=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6>\n[lb]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&travelmode=walking&origin=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82>\n[bm]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB>\n[mh]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=transit&origin=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85>\n[hg]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6&travelmode=walking&origin=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82>\n[ga]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking&origin=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6>\n[ac]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92>\n[co]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B>\n[os]: \u003chttps://www.google.com/maps/dir/?api=1&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>\n[sd]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>\n[dj]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97&travelmode=walking&origin=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82>\n[jt]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93+%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97&travelmode=walking&origin=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97>\n[jb]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2&travelmode=walking&origin=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97>\n[bc]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking&origin=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82>\n[bz]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0&travelmode=walking&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB>\n[za]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0>\n[gg]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0&travelmode=walking&origin=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6>\n[zg]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90+%E3%81%A8%E3%82%93%E3%81%BC%E7%8E%89%E9%A4%A8+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE1-6&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0>\n[oc]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>\n[op]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>\n[hc]: \u003chttps://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking&origin=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82>\n[photo-3]: \u003chttps://mirai-note.jp/pickup/man-made/night-view-love>\n[photo-6]: \u003chttps://www.klook.com/zh-TW/blog/otaru-travel/>\n[photo-8]: \u003chttps://maidreamin.com/shop/detail.html?id=27>\n");
+const coastPhotos=[3,6,8], coastStops=['天狗山 · 摸天狗鼻、看面具','小樽运河蓝灯 · 浅草桥 → 中央桥','狸小路 maidreamin'];
+const whichDay=i=>i===3&&onCoast()?otaruCoast:i===2&&onSouth()?southDay:days[i-1];
 function photo(i,n){
  const im=el('img','photo');
- im.src=getImage('day-0'+i+'-'+(n+1+(i===2&&!onSouth()?2:0))+'.webp');
+ im.src=getImage('day-0'+i+'-'+(i===3&&onCoast()?coastPhotos[n]:n+1+(i===2&&!onSouth()?2:0))+'.webp');
  im.alt='';im.decoding='async';
  return im
 }
@@ -193,7 +210,7 @@ function openPhoto(i,n){
  function show(at){
   n=(at+rows.length)%rows.length;
   const [title,href]=rows[n];
-  pic.src=getImage('day-0'+i+'-'+(n+1+(i===2&&!onSouth()?2:0))+'.webp');pic.alt=title;source.href=href;
+  pic.src=getImage('day-0'+i+'-'+(i===3&&onCoast()?coastPhotos[n]:n+1+(i===2&&!onSouth()?2:0))+'.webp');pic.alt=title;source.href=href;
   $('label').textContent=title;pos.textContent=(n+1)+' / '+rows.length;
  }
  prev.onclick=()=>show(n-1);next.onclick=()=>show(n+1);
@@ -235,7 +252,7 @@ function enlarge(title,content,src){
 $('close').onclick=()=>$('zoom').close();
 $('zoom').onclick=e=>{if(e.target===$('zoom')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
 $('cover').src=getImage('canal.jpg');
-const iNow=()=>onSouth()?2:Number((location.hash.match(/^#day-([1-5])$/)||[])[1]||0);
+const iNow=()=>onCoast()?3:onSouth()?2:Number((location.hash.match(/^#day-([1-5])$/)||[])[1]||0);
 function rideFor(d,url){
  const key=Object.keys(seed.rideStops).find(k=>url&&d.links.get(k)===url);
  return seed.rideStops[key]
@@ -251,11 +268,12 @@ function stopList(ride){
 function render(restore=false){
  if(!restore&&$('zoom').open)$('zoom').close();
  const y=window.scrollY,i=iNow(),v=$('view'),tabs=$('tabs');v.replaceChildren();tabs.replaceChildren();
- const city=i===2&&!onSouth();
+ const city=i===2&&!onSouth(),coast=i===3&&onCoast();
  $('hero').classList.toggle('compact',i>0);
  keys.forEach((k,j)=>{let q=a(k,jump(j));q.prepend(el('small','',dates[j]));if(j===i)q.setAttribute('aria-current','page');tabs.append(q)});
  const edit=$('edit');edit.href=repo+'/edit/main/'+nameFor(i);edit.textContent=i?'在 GitHub 编辑当天行程':'在 GitHub 编辑预算和预订';
  if(onSouth()){edit.href=repo+'/blob/84a2f7766f6f02d4c1a7a7d232d6895571c077c7/day-02.md';edit.textContent='在 GitHub 查看头大佛原版'}
+ if(coast){edit.href=repo+'/blob/main/index.html';edit.textContent='在 GitHub 查看雪海路线源文件'}
  const stay=el('section','basecamp'),baseRow=el('div','hotelrow');
  const locationurl=homeRefs.get('hotelmap'),backurl=i===2?days[1].links.get('go-hotel'):i===1?days[0].links.get('walk-hotel'):'https://www.google.com/maps/dir/?api=1&destination='+locationurl.split('query=').at(-1);
  baseRow.append(a('华盛顿 R&B · 札幌北 3 西 2',locationurl,'hotelname'),a('当前位置回酒店',backurl,'returnhome'));
@@ -279,7 +297,7 @@ function render(restore=false){
   const link=a('',url,'tag');link.append(el('small','',dates[j+1]+'　'+entry[0].slice(0,5)),el('span','',label));
   nights.append(link)
  }
- head.append(nights);
+ nights.append(a('1.02　雪海与天狗山新路线','#day-3-winter','tag primary'));head.append(nights);
  l.className='overview';days.forEach((d,j)=>{let card=a('',jump(j+1),'panel day'),s=el('div');s.append(el('small','',d.route.split('　')[0]),el('b','',d.title),el('p','',summaries[j]?.[2]||d.intro));card.append(photo(j+1,thumbs[j+1]),s);l.append(card)});
  let b=el('div','panel padded money');b.id='budget';b.style.scrollMarginTop='84px';b.append(el('h3','','人均预算'),el('strong','','¥ '+amt(total)),el('div','kicker','三人合计 '+amt(Math.round(total*3))+' 元'));
  for(const [name,val,paid] of expenses){let f=el('div','line');f.append(el('span','',name),el('b','',amt(val)+' 元'));b.append(f);if(paid&&paid!=='待填')b.append(el('small','','三人实付 '+paid))}
@@ -319,6 +337,13 @@ function render(restore=false){
   const main=a('市区 · 推荐','#day-2'),alt=a('头大佛 · 备选','#day-2-takino');
   (city?main:alt).setAttribute('aria-current','page');
   pick.append(main,alt);stay.append(pick)
+ }
+ if(i===3){
+  const pick=el('nav','day-pick'),main=a('雪海与手作 · 推荐','#day-3-winter'),alt=a('水族馆 · 原版','#day-3');
+  pick.setAttribute('aria-label','选择小樽路线');
+  (coast?main:alt).setAttribute('aria-current','page');
+  pick.append(main,alt);stay.append(pick);
+  if(!coast){const note=el('div','service');note.append('原版仅供对照。1 月 2 日 JR 减班，天狗山下行 17:00 结束。运河蓝灯在浅草桥至中央桥。',a(' 看更新路线','#day-3-winter'));stay.append(note)}
  }
  stay.append(el('p','origin',d.intro),tools);
  let toMap=el('button','tag primary',i<=2?'路线图与导航':'分段导航');toMap.onclick=()=>map.scrollIntoView({block:'start'});
@@ -401,10 +426,24 @@ function render(restore=false){
   }
   meals.append(lunch,dinner,backup);
   stay.append(meals,pins,sheet,guide);
+ }else if(coast){
+  const see=el('button','tag primary','看时间表');see.onclick=()=>timeline.scrollIntoView({block:'start'});
+  tools.append(see,toMap);
+  timeline.classList.add('jan-timeline');
+  const bar=el('div','sea-status'),links=el('div','tools');
+  bar.append(el('strong','','1 月 2 日 · 先查风雪和交通'),el('p','','小樽有大浪警报，留在车内和室内看海。JR 每小时预计取消 1–2 班。缆车 16:48 末上、17:00 末下，停运就改听古董风琴。'));
+  for(const [txt,k] of [['JR 运行','jr'],['小樽预警','weather'],['缆车与直播','live'],['巴士运行','bus']])links.append(a(txt,d.links.get(k),'tag'));
+  bar.append(links);stay.append(bar);
+  const fallback=el('details','shortcuts sea-alt'),plan=el('p');
+  plan.append(rich(d.note[2].replace('**山上看不清时**　',''),d.links));
+  fallback.append(el('summary','','缆车停运或山顶看不清，去哪里玩？'),plan);stay.append(fallback);
+  const pins=el('details','shortcuts'),buttons=el('div','tools');pins.append(el('summary','','从当前位置导航 · Google 地图'),buttons);
+  for(const [txt,k] of [['小樽築港','p'],['Wing Bay','w'],['小樽站','o'],['玻璃工房','g'],['滝波食堂','l'],['巴士总站','b'],['天狗山','m'],['音乐盒堂 2 号馆','z'],['浅草桥','a'],['中央桥','c'],['花尻 6 条店','j'],['回酒店','rb']])buttons.append(a(txt,d.links.get('pin-'+k),'tag'));
+  stay.append(pins);
  }else{
   tools.append(toMap,a('酒店去车站',hotelLeg[1],'tag'),a(i===5?'车站到机场':'晚上回酒店',(i===5?d.paths.at(-2):last)[1],'tag'));
  }
- if(i===3)tools.append(a('水族馆预售',d.links.get('aq-ticket'),'tag'),a('跳过天狗山，去音乐盒堂',d.links.get('no-mountain'),'tag'),a('18:05 运河散步',d.links.get('route-12'),'tag'),a('19:50 T38 夜景',d.links.get('t38'),'tag'),a('车站去女仆咖啡厅',d.links.get('to-maid'),'tag'),a('maidreamin 店铺',d.links.get('maid'),'tag'),a('女仆咖啡厅订位',d.links.get('book'),'tag'),a('车站直接回酒店',d.links.get('route-16'),'tag'));
+ if(i===3&&!coast)tools.append(a('水族馆预售',d.links.get('aq-ticket'),'tag'),a('跳过天狗山，去音乐盒堂',d.links.get('no-mountain'),'tag'),a('18:05 运河散步',d.links.get('route-12'),'tag'),a('19:50 T38 夜景',d.links.get('t38'),'tag'),a('车站去女仆咖啡厅',d.links.get('to-maid'),'tag'),a('maidreamin 店铺',d.links.get('maid'),'tag'),a('女仆咖啡厅订位',d.links.get('book'),'tag'),a('车站直接回酒店',d.links.get('route-16'),'tag'));
  if(i===4)tools.append(a('大丸假期营业',d.links.get('dai'),'tag'),a('JR 塔温泉',d.links.get('tower-spa'),'tag'),a('山上日归温泉',d.links.get('inn'),'tag'),a('旭川约车',d.links.get('taxi'),'tag'));
  if(i===5)tools.append(a('酒店寄存',d.links.get('luggage'),'tag'),a('从东急回酒店取箱',d.links.get('route-5'),'tag'));
  if(i!==2&&d.quick.length){
@@ -414,7 +453,7 @@ function render(restore=false){
   stay.append(quick)
  }
  const guidance=transport.trips[i-1];
- if(guidance&&i>2){
+ if(guidance&&i>2&&!coast){
   const brief=el('div','service');
   brief.append(rich(guidance[1],homeRefs),el('br'),rich(guidance[2],homeRefs));
   stay.append(brief)
@@ -429,11 +468,12 @@ function render(restore=false){
   for(const text of d.note.filter(x=>/^\*\*(约车泡山汤|已约车的)/.test(x))){const entry=el('p');entry.append(rich(text,d.links));transfer.append(entry)}
   timeline.append(transfer)
  }
+ if(coast)timeline.append(el('p','night-hint','日本时间。JR 时段含等车，按实际发车屏走。点地名开导航或官网，点照片放大。'));
  if(i===2)timeline.append(el('p','night-hint','点地名看 Google 地图，展开站名对照车厢屏幕。站数不含上车站。'));
  if(i===1){
   timeline.append(el('p','night-hint','点地名开始步行导航，点照片放大查看。'))
  }
- for(const [time,title,detail,url] of d.items){let row=el('article','item'),p=el('p');if((i===1&&/夜宵|零点听钟/.test(title))||(i===3&&/天狗山 ·|中央桥 → 龙宫桥|T38|狸小路|女仆咖啡厅/.test(title))||(i===2&&title.includes('摩天轮'))){row.style.background='#e6f5f1';row.style.boxShadow='inset 4px 0 #006966'}if(i===2&&title.includes('必去')){row.style.background='#fff2de';row.style.boxShadow='inset 4px 0 #b5521b'}const slot=(i===2&&onSouth()?seed.takino.photoStops:seed.photoStops[i]).indexOf(title);
+ for(const [time,title,detail,url] of d.items){let row=el('article','item'),p=el('p');if((i===1&&/夜宵|零点听钟/.test(title))||(i===3&&/天狗山 ·|中央桥 → 龙宫桥|T38|狸小路|女仆咖啡厅/.test(title))||(i===2&&title.includes('摩天轮'))){row.style.background='#e6f5f1';row.style.boxShadow='inset 4px 0 #006966'}if(i===2&&title.includes('必去')){row.style.background='#fff2de';row.style.boxShadow='inset 4px 0 #b5521b'}const slot=(coast?coastStops:i===2&&onSouth()?seed.takino.photoStops:seed.photoStops[i]).indexOf(title);
  if(slot>=0)row.append(photoButton(i,slot,true));
  const stamp=el('time','',time),ride=i===2?rideFor(d,url):null;
  if(ride){
@@ -446,6 +486,7 @@ function render(restore=false){
   else if(title.includes('→')||same('trip-water')||same('trip-facade'))stamp.append(el('span','d2line foot','步行'));
  }
  p.append(rich(detail,d.links));row.append(stamp,url?a(title,url):el('b','',title),p);
+ if(coast&&url===d.links.get('mh'))row.append(stopList({stops:['天狗山','小樽未来創造高校前','洗心橋','柏通','緑２丁目','市民会館通','緑１丁目','富岡１丁目','産業会館前','稲穂十字街','本局前']}));
  if(ride)row.append(stopList(ride));
  timeline.append(row)}
  l.append(timeline);
@@ -461,6 +502,21 @@ function render(restore=false){
   addRouteMap(seed.cityGeography,'以 R&B 酒店为起点的札幌市区图。家庭餐厅 0.1、二条市场 0.9、中岛公园 2.0、圆山动物园 4.0、北海道神宫 3.9、啤酒园 1.5、摩天轮 1.0 公里。','市区总览 · 距酒店的直线距离',d.links.get('gsi')||southDay.credit,'日本国土地理院底图',' · 点图放大。连线表示顺序，实际步行或乘车距离更长。','放大市区总览图');
   addRouteMap(seed.cityDiagram,'从家庭餐厅、二条市场和中岛公园到圆山、啤酒园及薄野的步行和地铁示意图','地铁换乘 · 方向和站数',d.links.get('railmap'),'札幌市交通局站内图',' · 点图放大。','放大地铁换乘图');
   map.append(el('h3','',navTitle));
+ }else if(coast){
+  map.append(el('h3','','小樽 · 乘车与步行顺序'));
+  const walk=el('div','sea-track');
+  for(const [time,where,desc,key] of [
+   ['上午','札幌 → 小樽築港','JR · 右侧看海','sp'],
+   ['10:00','Wing Bay 3 番街','连廊 · 4 楼窗边','pw'],
+   ['11:00','小樽站 → 玻璃工房','普通车 2 站后步行','og'],
+   ['12:05','三角市场','上坡回站前吃饭','gl'],
+   ['13:30','站前 ④ → 天狗山','直行 9 路 · 1 站','bm'],
+   ['16:07','天狗山 → 本局前','普通 9 路 · 10 站','mh'],
+   ['16:35','浅草桥 → 中央桥','取件后看运河蓝灯','ac'],
+   ['傍晚','小樽站 → 札幌','先查 JR 运行','os']]){
+    const entry=a('',d.links.get(key));entry.append(el('time','',time),el('b','',where),el('small','',desc));walk.append(entry)
+  }
+  map.append(walk,el('h3','',navTitle));
  }else{
   const alt=i===1?'札幌跨年步行图。酒店到北三条广场，沿大通公园去电视塔，经狸小路至山冈家，回酒店后往返钟楼。':d.title+(i===2?'。以酒店为起点，圆山动物园约 4.0 公里，北海道神宫约 3.9 公里，头大佛约 15.3 公里，瀑布约 16.3 公里':' 路线图');
   addRouteMap(getImage('day-0'+i+'-map.jpg'),alt,navTitle,d.credit,'日本国土地理院底图',i===1?' · 圆圈对应下方路段，地名后的数字为距酒店的直线公里数。点图放大。':i===2?' · 图中为距酒店的直线公里数。点图放大。':' · 连线表示顺序，点图放大。','放大地图')
@@ -475,6 +531,8 @@ function render(restore=false){
   shortcuts.style.marginBottom='12px'
  }else if(i===2){
   map.append(el('div','mapkey',city?'点下方路段打开 Google 地图。大通换乘看站内标志，参拜时按初诣分流箭头走。':'点下方路段查看起终点。地铁在大通站内换线，巴士提前按铃。真108 与真106 均可刷 Suica。'))
+ }else if(coast){
+  map.append(el('div','mapkey','点每段打开 Google 地图。雪天步行多留时间，JR 与巴士以当天实际运行为准。'));
  }else{
  map.append(el('div','mapkey','以下为各段预计里程与用时，不含候车和游览。点每段打开 Google 地图，缆车可查官网。'));
  }
