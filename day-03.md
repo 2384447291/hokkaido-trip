@@ -6,7 +6,7 @@
 
 07:30 起床，08:00 楼下 7-Eleven，08:41 坐 JR 右侧看雪海。三角市场吃海鲜丼，11:30 上车，12:00–13:00 留给天狗山。下山逛堺町通、北一硝子和六花亭，再看运河蓝灯，17:30 回札幌。
 
-[在手机上打开当天行程](https://2384447291.github.io/hokkaido-trip/?v=20270102-noon#day-3) · [全程图](https://2384447291.github.io/hokkaido-trip/?v=20270102-noon#day-3-map)
+[在手机上打开当天行程](https://2384447291.github.io/hokkaido-trip/?v=20270102-shukutsu#day-3) · [全程图](https://2384447291.github.io/hokkaido-trip/?v=20270102-shukutsu#day-3-map) · [祝津交通图](https://2384447291.github.io/hokkaido-trip/?v=20270102-shukutsu#day-3-lookout)
 
 ## 当天安排
 
@@ -48,9 +48,17 @@
 
 ## 祝津位置
 
-**祝津全景展望台 · 海边备选**　[地图][look] · [小樽市冬季通行说明][lookinfo]。1 月 2 日高浪警报预计到傍晚，期间不去。只有[警报解除][weather]、风小、确认坡道开放且无结冰才考虑。用这一段替换船见坂，**不要下山后再折返海边**。09:29 到站后从小樽站前 ③ 乘[09:40 普通 10 路][coastbus]，16 站到终点「おたる水族館」，09:58 下车，沿[开放的上坡路][slope]步行，平时约 10 分钟。10:50 前回车站，坐[11:06 普通 10 路][backbus]，16 站，11:24 回小樽站。每趟上下车刷 Suica。午餐后改坐 ④ [12:30 直行 9 路][up-late]，12:45 到天狗山。若排队、路滑或错过 09:40 就跳过祝津。
+**同一终点，两条路。** 从 JR 小樽站出站直走到站前巴士总站，找 ③ 号乘车处。乘[09:40 普通 10 路][coastbus]，上下车各刷一次 Suica。09:56 第 15 站「祝津」先别下，**09:58 第 16 站「おたる水族館」终点下车**。
 
-[小樽水族馆][aqua]　小樽市祝津 3 丁目 303 番地。[15:30 停止入馆，16:00 闭馆][aqhours]。
+**[祝津全景展望台][look]**　面朝水族馆，走左手游乐园围栏外的[上坡路][slope]，约 550 米，通常走 10–15 分钟。沿路绕弯，不上正门台阶，不用买水族馆门票。[冬季通行看积雪][lookinfo]。
+
+**[小樽水族馆][aqua]**　面朝水族馆，走正前方的[台阶到正门][gatewalk]，约 80 米。小樽市祝津 3 丁目 303 番地。[15:30 停止入馆，16:00 闭馆][aqhours]。只标位置，不排入行程。
+
+**返程**　原路下坡，10:50 前回到「おたる水族館」站。乘[11:06 普通 10 路][backbus]，16 站，11:24 回小樽站前。若天气允许且选择这条支线，就用它替换船见坂，午餐后改从 ④ 乘[12:30 直行 9 路][up-late]，12:45 到天狗山。错过 09:40 就按原计划走。
+
+[小樽站前 → 巴士终点][bus-go] · [终点 → 展望台][slope] · [终点 → 水族馆][gatewalk] · [终点 → 小樽站前][bus-return]
+
+**1 月 2 日高浪警报预计到傍晚，主线跳过祝津。** 只有[警报解除][weather]、风小、坡道开放且无结冰时才考虑。
 
 ## 分段导航
 
@@ -137,7 +145,9 @@
 
 ## 路线示意
 
-![札幌往返小樽全程示意图](day-03-map.svg)
+![札幌往返小樽全程、祝津巴士及两条步行路线](day-03-map.svg)
+
+祝津步行示意图　[国土地理院「淡色地図」][coast-gsi] · [© OpenStreetMap contributors][osm]
 
 上图为札幌往返，下图放大堺町通和运河。数字为直线公里数，连线表示顺序。底图采用国土地理院「淡色地図」。[查看小樽地理图][gsi]
 
@@ -223,7 +233,6 @@
 [ro]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+2%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0+%E5%B0%8F%E6%A8%BD%E5%B8%82%E5%A0%BA%E7%94%BA6-13&travelmode=walking&origin=%E5%85%AD%E8%8A%B1%E4%BA%AD+%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3%E5%BA%97+%E5%B0%8F%E6%A8%BD%E5%B8%82%E5%A0%BA%E7%94%BA7-22>
 [otai]: <https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90%E9%A4%A8+%E6%9C%AC%E5%BA%97+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851-1-8&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+2%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0+%E5%B0%8F%E6%A8%BD%E5%B8%82%E5%A0%BA%E7%94%BA6-13>
 [ta]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking&origin=%E5%A4%A7%E6%AD%A3%E7%A1%9D%E5%AD%90%E9%A4%A8+%E6%9C%AC%E5%BA%97+%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851-1-8>
-[slope]: <https://www.google.com/maps/dir/?api=1&destination=%E7%A5%9D%E6%B4%A5%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E5%B1%95%E6%9C%9B%E5%8F%B0+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking&origin=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8+%E3%83%90%E3%82%B9%E5%81%9C+%E5%B0%8F%E6%A8%BD%E5%B8%82>
 [mh-walk]: <https://www.google.com/maps/dir/?api=1&destination=%E8%88%B9%E8%A6%8B%E5%9D%82+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking&origin=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82>
 [mh-back]: <https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking&origin=%E8%88%B9%E8%A6%8B%E5%9D%82+%E5%B0%8F%E6%A8%BD%E5%B8%82>
 [mgate]: <https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&travelmode=walking&origin=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82>
@@ -233,6 +242,13 @@
 [up-late]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604618&datetime=2027-01-02T12:30:00&node=00300075&operation=82ac001a&stop-no=1>
 [tripdown]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604619&datetime=2027-01-02T13:37:00&node=00300239&operation=805c0044&stop-no=1>
 [down-alt]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604619&datetime=2027-01-02T14:07:00&node=00300239&operation=805c0045&stop-no=1>
+[bus-go]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D+%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB+%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9&destination=43.236651,141.013060&travelmode=transit>
+[bus-return]: <https://www.google.com/maps/dir/?api=1&origin=43.236651,141.013060&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D+%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB+%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9&travelmode=transit>
+[gatewalk]: <https://www.google.com/maps/dir/?api=1&origin=43.236651,141.013060&destination=43.236905,141.012100&travelmode=walking>
+[slope]: <https://www.google.com/maps/dir/?api=1&origin=43.236651,141.013060&destination=43.238157,141.009495&travelmode=walking>
+[pin-aq]: <https://www.google.com/maps/dir/?api=1&destination=43.236905,141.012100>
+[coast-gsi]: <https://maps.gsi.go.jp/#18/43.23712/141.01112/>
+[osm]: <https://www.openstreetmap.org/copyright>
 [coastbus]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604267&datetime=2027-01-02T09:40:00&node=00300075&operation=80650020&stop-no=1>
 [backbus]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604270&datetime=2027-01-02T11:06:00&node=00300078&operation=80680022&stop-no=1>
 [kita-hours]: <https://kitaichiglass.co.jp/nenmatsunenshi2026_2027/>
