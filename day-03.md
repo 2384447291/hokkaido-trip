@@ -1,175 +1,215 @@
 [五日总览](README.md) · [前一天](day-02.md) · [后一天](day-04.md)
 
-# D3　小樽水族馆、天狗山与运河夜游
+# D3　小樽雪海、天狗山与运河蓝灯
 
 **1 月 2 日 · 周六**　札幌 → 小樽 → 札幌
 
-07:30 从 R&B 出发。午餐后视客流上天狗山，18:05 在中央桥看灯，再往龙宫桥方向慢走。19:00 回札幌，19:50 有空再上 JR 塔 T38，21:15 去狸小路女仆咖啡厅。
+07:30 起床，最迟 08:00 下楼买早餐。08:41 坐普通车直达小樽，右侧看雪海。上午逛船见坂和三角市场，午餐吃海鲜丼与烤青花鱼。下午上天狗山，沿运河看蓝灯，17:30 回札幌。
 
-![船见坂望向港口、雪中企鹅散步、天狗山港灯参考、音乐盒堂本馆、北一硝子三号馆、小樽运河蓝灯、JR 塔 T38 夜景、狸小路女仆咖啡厅](day-03-photos.jpg)
+[在手机上打开当天行程](https://2384447291.github.io/hokkaido-trip/?v=20270102-direct#day-3) · [全程图](#路线示意)
 
 ## 当天安排
 
-| 当地时间 | 地点与活动 | 怎么走、看什么 |
-|---|---|---|
-| 07:30 – 08:06 | [酒店 → 札幌站][stop-01] | 从 R&B 向北走到札幌站南口，留 10–15 分钟，持四日券进站。 |
-| 08:06 – 08:53 | [札幌 → 小樽站][stop-02] | 普通列车坐到小樽站，路上靠右看海。 |
-| 08:53 – 09:25 | [船见坂][stop-03] | 沿坡道下段回望港口，09:25 前回站。路滑或列车晚点直接去巴士站。 |
-| 09:25 – 10:00 | [3 号站台 → 水族馆][stop-04] | 小樽站前 3 号站台，09:40 坐 10 路经高岛到终点。车程约 20 分钟，约 10 元。 |
-| 10:00 – 10:50 | [小樽水族馆][aq-ticket] | 提前买电子票，约 55 元。先看本馆鱼类再去海豚馆。预售票能省下售票窗口排队，入场仍可能等候。 |
-| 11:00 – 11:20 | [海狮与海豚][stop-06] | 在「イルカスタジアム」看表演。人多提前离场，优先去企鹅广场。 |
-| 11:30 – 11:40 | [企鹅雪中散步][stop-07] | 提前到「ペンギン広場」，看企鹅沿雪道从身前走过。活动约 10 分钟，可能因天气或动物状态取消。 |
-| 11:50 – 12:20 | [水族馆 → 寿司屋通][route-5] | 提前约三人车去「小樽寿司屋通り」。雪天晚到就多留时间吃饭，不追缆车。 |
-| 12:20 – 12:55 | [寿司午餐][stop-11] | 找能直接入座的寿司店。若需要等位，买外带或就近吃简餐。 |
-| 12:55 – 13:15 | [寿司屋通 → 天狗山][route-6] | 先查风况和客流，三人打车去山麓。只想看夜景或遇停运，就直接去音乐盒堂。 |
-| 13:15 – 14:15 | [天狗山 · 看客流决定][info-3] | 仅在下一班能轻松上车时买票，山顶看雪港，14:00 准备下山。人多就走，不等日落。 |
-| 14:15 – 14:40 | [山麓 → 音乐盒堂][route-8] | 三人打车到「小樽オルゴール堂 本館」。不去天狗山时可提前慢逛。 |
-| 14:40 – 15:10 | [音乐盒堂本馆][stop-09] | 看蒸汽钟，进红砖老楼听八音盒。 |
-| 15:10 – 16:05 | [北一硝子、堺町通][route-9] | 到三号馆看玻璃器皿。LeTAO PATHOS 有队就外带，留足步行时间。 |
-| 16:05 – 16:30 | [堺町通 → 旧手宫线][route-10] | 往中央通走，找旧铁路遗址。路滑只在平坦街边看。 |
-| 16:30 – 17:00 | [旧手宫线 → 中央桥][route-11] | 沿旧铁道散步拍照，顺中央通走到运河附近。 |
-| 17:00 – 18:05 | [中央桥附近晚餐][food] | 优先直接入座。想回札幌补汤咖喱，就把这一段留作休息。 |
-| 18:05 – 18:25 | [中央桥 → 龙宫桥方向][route-12] | 先朝浅草桥看蓝灯，然后沿运河往北走一小段。人多不抢机位，不必走到龙宫桥。 |
-| 18:25 – 19:00 | [步行回小樽站][route-13] | 18:25 前折回中央桥，沿中央通上坡回站。路滑就提早走，留出进站时间。 |
-| 19:00 – 19:34 | [小樽 → 札幌][info-9] | 目标快速 Airport 170 号。错过先找更早可乘的车，19:56 → 20:41 为后备，晚到直接去狸小路。 |
-| 19:34 – 19:50 | [札幌站 → JR 塔入口][route-15] | 找札幌 STELLAR PLACE 中央电梯Ⅱ，到东区 6 楼。赶时间或想吃汤咖喱就跳过。 |
-| 19:50 – 20:20 | [T38 俯瞰夜景 · 可选][t38] | 视野好且无需排队才上 38 楼。成人 740 日元，约 31 元。20:20 离开。 |
-| 20:20 – 21:15 | [札幌站 → 狸小路][to-maid] | 南北线往真驹内坐一站到大通，沿地下街往狸小路。到南 2 条西 4 丁目清水大厦 6 楼。 |
-| 21:15 – 22:15 | [maidreamin 女仆咖啡厅][maid] | 札幌狸小路店，三人位未订。夜间每人预留约 164 元，先确认是否为 HYPER 时段。点歌、合照另计。 |
-| 22:15 – 22:40 | [狸小路 → 华盛顿 R&B][from-maid] | 沿站前通北上，到北 3 条往东走回酒店。明早 06:35 集合去旭岳。 |
+| 当地时间 | 地点与活动 | 怎么走、看什么 | 类型 |
+|---|---|---|---|
+| 07:30 – 08:00 | [R&B 酒店 · 起床准备][pin-rb] | 带上每人的 JR 四日券、Suica 和现金。先查[札幌站发车表][jsap]，选 1 月 2 日「函館線 小樽方面」，红叉是停运。 | 出发前 |
+| 08:00 – 08:15 | [楼下 7-Eleven · 早餐][seven] | 买饭团或三明治配热饮，带回房间吃也来得及。**08:15 前往札幌站走**，晚了就坐 09:10。 | 用餐 · 便利店 |
+| 08:15 – 08:30 | [R&B 酒店 → JR 札幌站南口][route-1] | 从北 3 条往北，沿清过雪的人行道走。雪天留 10–15 分钟。找「JR 札幌駅」南口，别进地铁闸机。 | 步行 |
+| 08:30 – 08:41 | [札幌站 · 找「普通 小樽行」][jsap] | 看屏幕确认站台和终点「小樽」，不要坐终到手稲的车。每人插入有效四日券，过闸后取回。**08:30 还没进站就不赶**，改坐 09:10 快速エアポート 27 号自由席，避开 4 号车，09:45 直达。 | 站内 · JR 四日券 |
+| 08:41 – 09:29 | [札幌 → 小樽 · 普通列车][op] | 面朝行车方向坐**右侧**。09:09 过銭函后准备相机，09:18 朝里前后看雪岸和石狩湾。不用换车，也不用在朝里下车，坐到终点「小樽」。 | JR · 14 站 · 四日券 |
+| 09:29 – 10:05 | [小樽站 → 船见坂][hill] | 出闸取回四日券，往车站北侧走。沿坡走到能回望港口的地方即可，站在人行道上拍照。09:45 到就缩短拍照时间。结冰或风雪大时直接去[三角市场][oc]。 | 步行 |
+| 10:05 – 10:40 | [船见坂 → 三角市场][market] | 下坡回小樽站旁的市场，看看鱼摊，进室内暖和一会儿。先问午餐店今天是否营业、有无烤青花鱼。若没确认开门，就在[滝波食堂][pin-l]门口取号，扫码看进度。 | 步行 |
+| 10:40 – 11:00 | [三角市场 → なりたんとこ][diner] | **确认营业再走过去**，从市场往稲穂 2 丁目 16-9 走约 10 分钟。1 月 2 日营业未确认，电话 070-9118-3860。可问「今日、ランチは営業していますか？ 焼きサバと海鮮丼はありますか？」 | 步行 |
+| 11:00 – 11:45 | [海鲜丼＋烤青花鱼 · なりたんとこ][pin-na] | 三人合点 **季節の海鮮丼** 2,980、**焼サバ定食** 1,880、**小樽前浜丼** 1,980，合计 6,840 日元，青花鱼分着尝。[看菜单][nar]。若店休或售罄，留在[三角市场滝波食堂][pin-l]吃三拼海鲜丼，普通份 2,970 日元。**只收现金**，1 月 2 日 08:00–16:00，可能提前停号。这家菜单有烤花鱼，未列烤青花鱼。[取号][queue] · [假期营业][lunch] | 用餐 · 备现金 |
+| 11:45 – 12:05 | [午餐店 → 旧手宫线遗址][nt] | 沿中央通往运河方向走，在旧铁路与马路交会处看老铁轨。若在滝波吃饭，[从市场出发][lt]。积雪盖住轨道时，拍拍铁路标志和街景就好。 | 步行 |
+| 12:05 – 12:45 | [旧手宫线 · 老街散步][pin-tr] | 沿中央通一带看老铁道和仓库，走清雪的人行道。积雪盖住轨道就拍路口的铁路标志。风雪大时提前回站内休息。 | 步行 |
+| 12:45 – 13:30 | [旧手宫线 → 小樽站前 ④][terminal] | 沿中央通往车站走，约 10–15 分钟。先看[索道和山顶直播][live]，运行正常就到中央巴士总站 **4 号站台**，13:15 前排队。若停运或看不清，去[音乐盒堂 2 号馆][bz]。 | 步行 |
+| 13:30 – 13:45 | [小樽站前 ④ → 天狗山山脚][bm] | 看清车头「直行・天狗山」，[查这班车][tripup]。上、下车各刷一次同一张 Suica。错过就看 13:40 普通 9 路，约 20 分钟到。索道停运时直达车也可能停开。 | 直行 9 路 · 1 站 · Suica |
+| 13:45 – 14:15 | [山脚雪乐园 · 雪圈或雪橇][park] | 先看「スノーパーク」是否开放。入场免费，雪橇每小时 500 日元，雪圈 1,000 日元。先问能不能三人轮用。若已有人排队上山，优先坐缆车。 | 玩雪 · 看开放情况 |
+| 14:15 – 14:40 | [天狗山 · 乘缆车上山][hours] | 观光往返每人 2,000 日元。买票前看[山顶画面][live]，确认缆车运行。若队伍超过 20 分钟，先判断是否还来得及。冬季不沿雪道或公路步行上下山。 | 缆车 · 另购往返票 |
+| 14:40 – 15:15 | [天狗山 · 摸天狗鼻、看面具][mask] | 先在开放的观景区看雪城和港湾。进屋找「鼻なで天狗さん」摸鼻许愿，再到天狗の館找一张最喜欢的天狗面具。风大时留在室内。 | 山顶参观 |
+| 15:15 – 15:55 | [天狗山顶 → 山脚巴士站][hours] | 目标坐 15:24 或 15:36 下行。排队人多就提前下山，下山出站跟「バスのりば」。1 月 2 日末上 16:48、末下 17:00，以现场公告为准。 | 缆车 · 用返程票 |
+| 16:07 – 16:18 | [天狗山 → 本局前][mh] | 坐[普通 9 路往小樽駅前][tripdown]，上下车各刷一次。第 9 站「稲穂十字街」后按铃，第 10 站「本局前」下。若错过就坐 16:37，留在车上回小樽站，跳过运河。 | 9 路 · 10 站 · Suica |
+| 16:18 – 16:30 | [本局前 → 浅草桥][bc] | 从巴士站沿街往运河方向下坡，找「浅草橋街園」。倘若风雪加大或下山晚，跳过运河，直接回小樽站。 | 步行 |
+| 16:30 – 16:48 | [小樽运河蓝灯 · 浅草桥 → 中央桥][ac] | 沿开放步道往中央桥拍倒影和仓库。**16:48 就往车站走**，不用走到码头或海边。[查看亮灯段][blue] | 步行 |
+| 16:48 – 17:10 | [中央桥 → 小樽站][co] | 在中央桥转进中央通，往车站方向直走上坡，留 20 分钟。进站前看[小樽发车屏][jota]，取出四日券。 | 步行 |
+| 17:10 – 17:30 | [小樽站 · 找札幌方向自由席][jota] | 插入四日券进闸并取回。认准「快速エアポート 156 号・新千歳空港行」，按屏幕找站台，**避开 4 号车**。 | 站内 · JR 四日券 |
+| 17:30 – 18:08 | [小樽 → 札幌 · 快速 156 号][os] | 坐到**札幌**就下，预计 18:08 左右抵达。若错过，先查[小樽站发车表][jota]，看 17:35 往千歳的普通车或 18:08 往江別的普通车。别等已标停运的 18:00 快速。 | JR · 6 站 · 四日券 |
+| 18:08 – 18:25 | [JR 札幌站 → 地铁さっぽろ站][ms] | 用四日券出 JR 闸机，取回收好。往南口找「地下鉄・南北線」绿色 N 标志，下到地下层。想早点休息就从[南口步行回酒店][route-16]。 | 步行 · 出闸换乘 |
+| 18:25 – 18:40 | [地铁札幌 N06 → 薄野 N08][susu] | 刷 Suica 进闸，乘真駒内方向，大通 N07 不下，薄野「すすきの」N08 下车，再刷同一张卡出闸。时间含候车。 | 南北线 · 2 站 · Suica |
+| 18:40 – 19:00 | [薄野站 → 花尻 6 条店][dj] | 出闸往南 6 条西 6 丁目，找「花尻ジンギスカン すすきの6条店」。三人未预约，可先打 011-552-3440 问位。 | 步行 |
+| 19:00 – 20:45 | [花尻 · 成吉思汗烤羊肉][go-lamb] | 先点羊肉配蔬菜，三个人吃完再加。店方有[年初营业安排][lamb-hours]，座位看现场。[查看菜单][lamb-info]。想早睡可[直接走回酒店][jb]。 | 用餐 · 未订位 |
+| 20:45 – 21:15 | [花尻 → 狸小路][jt] | 愿意继续再往北走，到南 2 条西 4 丁目清水大楼 6 楼。若取消夜场，就[从餐厅直接回酒店][jb]。 | 步行 · 可选 |
+| 21:15 – 22:00 | [狸小路 maidreamin][maid] | [先查当日入店时段与收费][maid]，三人未订位，现场有空位再进。[查看订位][book]。次日要早起，排队就回酒店。 | 用餐 · 可选 |
+| 22:00 – 22:25 | [狸小路 → R&B 酒店][from-maid] | 沿札幌站方向往北，经过大通回到北 3 条西 2 丁目。收好次日要用的四日券。 | 步行 |
+
+## 祝津位置
+
+**祝津展望台**　[查看位置][look]。1 月 2 日预计有大浪，建议跳过。仅在警报解除、风小且坡道确认可走时考虑。小樽站前 ③ 乘 [10 或 11 路][info-2] 到「おたる水族館」，下车后上坡平时约 10 分钟，冬季视积雪而定。[市政府说明][lookinfo]
+
+[小樽水族馆][aqua]　小樽市祝津 3 丁目 303 番地。[15:30 停止入馆，16:00 闭馆][aqhours]。
 
 ## 分段导航
 
-距离与耗时为规划估算，候车、排队和停留另计。点每段查 Google 地图，缆车点开查官网。
+1. [酒店 → JR 札幌站南口][route-1]　**步行 · 约 10–15 分钟**
+   08:15 从酒店出发，往北走。
 
-1. [酒店 → 札幌站][route-1]　**步行 · 平常约 5 分钟，雪天留 10–15 分钟**
-   从酒店楼下 7-Eleven 沿蟹本家一侧向北，走札幌站南口，到 JR 东检票口。
-2. [札幌站 → 小樽站][route-2]　**JR · 约 33.8 公里 · 47 分钟**  
-   08:06 普通车坐到「小樽駅」。错过就查 08:17 那班，08:13 只到手稻。
-3. [小樽站 ↔ 船见坂][route-3]　**往返步行 · 约 1 公里 · 18–24 分钟**  
-   沿车站北侧走到坡道下段，回望港口后原路回站。路滑不上陡坡，不站车道拍照。
-4. [小樽站 → 小樽水族馆][route-4]　**10 路巴士 · 约 6 公里 · 20–25 分钟**  
-   小樽站前巴士总站 3 号站台，09:40 乘 10 路经高岛，到「おたる水族館」终点。
-5. [水族馆 → 寿司屋通][route-5]　**出租车 · 约 6–7 公里 · 20–30 分钟**
-   11:50 在水族馆门口集合，出发前确认上车点。
-6. [寿司屋通 → 天狗山山麓][route-6]　**出租车 · 约 3–4 公里 · 15–20 分钟**
-   目的地是山脚的「小樽天狗山ロープウエイ 山麓駅」。
-7. [天狗山山麓 ↔ 山顶][route-7]　**索道 · 单程约 5 分钟**
-   往返约 84 元。通常每 12 分钟一班，天气和现场等候情况优先。
-8. [山麓 → 音乐盒堂][route-8]　**出租车 · 约 4 公里 · 15–25 分钟**
-   在本馆门前下车，可在堺町通一路向北逛。
-9. [音乐盒堂 → 北一硝子][route-9]　**步行 · 约 200 米 · 3–5 分钟**
-   往北去北一硝子三号馆，途经甜品店。
-10. [北一硝子 → 旧手宫线][route-10]　**步行 · 约 1.2 公里 · 20–25 分钟**
-   经堺町通、色内往中央通方向走，结冰时留出余量。
-11. [旧手宫线 → 中央桥][route-11]　**步行 · 约 400 米 · 6–10 分钟**
-   往港口方向走，晚饭后再沿河散步。
-12. [中央桥 → 龙宫桥方向][route-12]　**步行 · 往返留 20 分钟**
-   先在中央桥看南侧蓝灯，朝北走几分钟就折回，不用走完全程。
-13. [中央桥 → 小樽站][route-13]　**步行 · 约 750 米 · 15–20 分钟**
-   沿中央通往西回小樽站。18:25 动身，雪天更早。
-14. [小樽站 → 札幌站][route-14]　**JR · 约 33.8 公里 · 34 分钟**
-   19:00 出发，19:34 到。赶不上就查下一班，优先保留女仆咖啡厅。
-15. [札幌站 → JR 塔 T38][route-15]　**站内步行 · 留 15 分钟**
-   去 STELLAR PLACE 东区 6 楼，确认视野和等候情况。
-16. [札幌站 → 狸小路女仆咖啡厅][to-maid]　**地铁＋步行 · 预留 34 分钟**
-   从 JR 转南北线到大通站，沿地下街向南走到狸小路。店在南 2 条西 4 丁目 10-2 清水大厦 6 楼。
-17. [狸小路女仆咖啡厅 → 酒店][from-maid]　**步行 · 约 20–25 分钟**
-   22:15 离店，沿站前通向北过大通公园，到北 3 条向东回 R&B。
+2. [札幌 → 小樽][op]　**JR · 四日券 · 14 站 · 48 分钟**
+   08:41 普通车直达，右侧看海。若改坐 09:10 快速，全程 6 站、35 分钟。
 
-### 从酒店单独去某一站
+3. [小樽站 → 船见坂][hill]　**步行 · 约 10–15 分钟**
+   雪大或结冰就留在车站一带。
 
-[小樽站][from-1] · [船见坂][from-2] · [小樽水族馆][from-3] · [音乐盒堂][from-4] · [天狗山山麓站][from-5] · [小樽运河][from-6] · [女仆咖啡厅][direct-maid]
+4. [船见坂 → 三角市场][market]　**步行 · 约 10 分钟**
+   原路下坡，往小樽站方向走。
+
+5. [三角市场 → なりたんとこ][diner]　**步行 · 约 10 分钟**
+   确认午餐营业后再去。
+
+6. [午餐店 → 旧手宫线遗址][nt]　**步行 · 约 10–20 分钟**
+   在中央通与旧铁路交会处看铁轨。
+
+7. [旧手宫线 → 小樽站前 ④][terminal]　**步行 · 约 10–15 分钟**
+   沿中央通回站，13:15 前到 4 号站台。
+
+8. [小樽站前 ④ → 天狗山山脚][bm]　**直行 9 路 · 1 站 · Suica · 15 分钟**
+   直行车一站到底。
+
+9. [天狗山山脚 ⇄ 山顶][hours]　**往返索道 · 单程约 4 分钟**
+   15:15 开始排队下山，1 月 2 日 17:00 结束。
+
+10. [天狗山 → 本局前][mh]　**9 路 · 10 站 · Suica · 11 分钟**
+   普通车，不坐直达。
+
+11. [本局前 → 浅草桥][bc]　**步行 · 约 10–12 分钟**
+   先到浅草桥街园。
+
+12. [小樽运河蓝灯 · 浅草桥 → 中央桥][ac]　**步行 · 含拍照约 18 分钟**
+   到中央桥折回市区。
+
+13. [中央桥 → 小樽站][co]　**步行 · 约 20 分钟**
+   沿中央通上坡回小樽站。
+
+14. [小樽 → 札幌 · 快速 156 号][os]　**JR · 6 站 · 四日券 · 约 38 分钟**
+   新千歳空港方向，札幌下。
+
+15. [JR 札幌站 → 地铁さっぽろ站][ms]　**步行 · 出闸换乘 · 约 15 分钟**
+   JR 出闸后跟南北线标志。
+
+16. [地铁札幌 N06 → 薄野 N08][susu]　**南北线 · 2 站 · Suica · 含候车约 15 分钟**
+   真駒内方向。
+
+17. [薄野站 → 花尻 6 条店][dj]　**步行 · 预留 20 分钟**
+   别走到同名其他分店。
+
+18. [花尻 → 狸小路][jt]　**步行 · 可选 · 含找店约 20–30 分钟**
+   夜场可跳过。
+
+19. [狸小路 → R&B 酒店][from-maid]　**步行 · 约 20–25 分钟**
+   往北回酒店。
 
 ## 出发前确认
 
-- **回札幌后**　[狸小路店][maid] 常规营业至 23:00。普通时段每小时 880 日元另加一单，HYPER 时段每小时 3,800 日元。1 月 2 日的时段、收费与[预约][book]待确认。若 JR 晚到且不能延后，按[札幌站直接回酒店][route-16]走，保留翌日出发时间。
-- 水族馆 1 月 2 日 10:00–16:00 营业，冬季海兽公园不开放。先看入口告示，企鹅散步可能因天气或动物状态变动。
-- 12 月 29 日至 1 月 3 日水族馆巴士按周末时刻。09:40 的 10 路若停驶或满员，三人从站前直接打车去水族馆。
-- **少排队的路线**　先核对[水族馆预售][aq-ticket]和[小樽约车范围][reserve-taxi]。若午餐晚了、山上风大或只想看夜景，从[寿司屋通直接去音乐盒堂][no-mountain]，不必绕山脚。
-- **天狗山**　1 月 2 日末班上行 16:48、下行 17:00。[通往山顶的公路冬季封闭][winter-road]，出租车只能送到山麓。照片里的港灯是风景参考，这天上山只看白天雪景。
-- **堺町通**　音乐盒堂本馆计划 09:00–18:00，北一厅 10:00–17:00，LeTAO PATHOS 09:00–17:00。以各店新年公告为准。
-- **晚饭后再看灯**　浅草桥至中央桥的[蓝灯][info-13]亮至 22:30。在中央桥看完灯后往[龙宫桥方向][canal-north]走一小段，通常人更少。18:25 前从中央桥往车站走。
-- **回札幌看夜景**　[JR 塔展望室 T38][t38]常规最晚 21:30 入场。只看 19:50–20:20 这一段。列车晚点、窗外雾大、需要排队就直奔狸小路。若首晚没吃到汤咖喱，可跳过小樽晚餐和 T38，19:34 后到札幌站 APIA WEST 的 [SAMURAI.][sam]，先确认营业和候位。
+- **出门和返程前查 JR**　1 月 2 日因风雪减班。[札幌站][jsap]查小樽方向，[小樽站][jota]查札幌方向，均以当日发车屏为准。
+- **看海与山路**　有[高浪或风雪警报][weather]就留在车内看海，跳过祝津。避开海滩、防波堤和临海陡坡。天狗山[冬季登山公路封闭][road]，不上雪道徒步。
+- **山上看不清时**　从[小樽站前走去音乐盒堂 2 号馆][bz]，沿堺町通走约 30–40 分钟。赶得上就听[15:00 免费古董管风琴演奏][music]，约 15 分钟。15:50 前[走去浅草桥][za]，16:48 从中央桥回站。
+- **每人 Suica 交通余额**　天狗山两程巴士约 480 日元，加札幌地铁约 210 日元，建议至少留 1,500 日元。餐费、门票、缆车另算。[巴士刷卡说明][ic]。
+- **午餐给店员看**　今日は焼サバ定食と季節の海鮮丼、両方ありますか？（今天烤青花鱼定食和季节海鲜丼两样都有吗？）
 
-[女仆咖啡厅营业与收费][maid] · [预约三人位][book] · [企鹅时刻][info-1] · [水族馆巴士][info-2] · [索道末班][info-3] · [下山巴士][info-4] · [小樽站 3 号台][info-5] · [小樽站 4 号台][info-6] · [天狗山交通][info-7] · [JR 去程][info-8] · [JR 返程][info-9] · [音乐盒堂][info-10] · [北一厅][info-11] · [堺町通新年营业表][info-12] · [运河蓝灯][info-13] · [缆车运行公告][info-14]
+## 实用链接
+
+[札幌站][jsap] · [小樽站][jota] · [午餐菜单][nar] · [滝波年始营业][lunch] · [中央巴士][bus] · [正月巴士时刻][nybus] · [天狗山索道][hours] · [运河亮灯][blue] · [花尻营业][lamb-hours]
 
 ## 路线示意
 
-![当天主要地点](day-03-map.jpg)
+![札幌往返小樽全程示意图](day-03-map.svg)
 
-[日本国土地理院底图][gsi]，连线仅表示游览顺序，具体路口请点分段导航。
+图中连线表示游览顺序，非等比例。具体路口请点分段导航。[查看小樽地理图][gsi]
 
-照片来源　[船见坂望向港口][photo-1] · [雪中企鹅散步][photo-2] · [天狗山港灯参考][photo-3] · [音乐盒堂本馆][photo-4] · [北一硝子三号馆][photo-5] · [小樽运河蓝灯][photo-6] · [JR 塔 T38 夜景][photo-7] · [狸小路女仆咖啡厅][photo-8]
+照片来源　[JR 快速エアポート · 列车外观][scene-0] · [朝里海岸 · 雪线与列车][scene-1] · [船见坂 · 向下看港口][scene-2] · [三角市场 · 滝波食堂店门][scene-3] · [なりたんとこ · 季节海鲜丼][scene-4] · [なりたんとこ · 烤青花鱼定食][scene-5] · [祝津展望台 · 高浪时跳过 © 小樽観光協会][scene-6] · [天狗山山脚 · 雪圈][scene-7] · [天狗山冬景 · 缆车与港口][scene-8] · [天狗の館 · 面具墙][scene-9] · [山顶室内 · 摸天狗鼻许愿][scene-10] · [音乐盒堂 2 号馆 · 古董管风琴][scene-11] · [小樽运河 · 蓝灯][scene-12] · [花尻 · 成吉思汗烤羊肉][scene-13] · [狸小路 · maidreamin][scene-14]
 
-[五日总览](README.md) · [前一天](day-02.md) · [后一天](day-04.md)
-
-[stop-01]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
-[stop-02]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85&travelmode=transit>
-[stop-03]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85&destination=%E8%88%B9%E8%A6%8B%E5%9D%82+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
-[stop-04]: <https://otaru-aq.jp/guide/bus>
-[stop-05]: <https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8>
-[stop-06]: <https://otaru-aq.jp/choineta/news/news-36909>
-[stop-07]: <https://otaru-aq.jp/choineta/news/news-36909>
-[stop-09]: <https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82%20%E6%9C%AC%E9%A4%A8>
-[stop-11]: <https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E5%AF%BF%E5%8F%B8%E5%B1%8B%E9%80%9A%E3%82%8A>
+[pin-rb]: <https://www.google.com/maps/dir/?api=1&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2&travelmode=walking>
+[jsap]: <https://www3.jrhokkaido.co.jp/webunkou/timetable.html?id=091>
+[seven]: <https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%96%E3%83%B3%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E6%9C%AD%E5%B9%8C%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30>
 [route-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
-[route-2]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85&travelmode=transit>
-[route-3]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85&destination=%E8%88%B9%E8%A6%8B%E5%9D%82+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
-[route-4]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85&destination=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8&travelmode=transit>
-[route-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8&destination=%E5%B0%8F%E6%A8%BD%E5%AF%BF%E5%8F%B8%E5%B1%8B%E9%80%9A%E3%82%8A&travelmode=driving>
-[route-6]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E5%AF%BF%E5%8F%B8%E5%B1%8B%E9%80%9A%E3%82%8A&destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=driving>
-[route-7]: <https://tenguyama.ckk.chuo-bus.co.jp/hours-and-fees/>
-[route-8]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+%E6%9C%AC%E9%A4%A8&travelmode=driving>
-[route-9]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+%E6%9C%AC%E9%A4%A8&destination=%E5%8C%97%E4%B8%80%E7%A1%9D%E5%AD%90+%E4%B8%89%E5%8F%B7%E9%A4%A8+%E5%B0%8F%E6%A8%BD&travelmode=walking>
-[route-10]: <https://www.google.com/maps/dir/?api=1&origin=%E5%8C%97%E4%B8%80%E7%A1%9D%E5%AD%90+%E4%B8%89%E5%8F%B7%E9%A4%A8+%E5%B0%8F%E6%A8%BD&destination=%E6%97%A7%E6%89%8B%E5%AE%AE%E7%B7%9A%E8%B7%A1+%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A+%E5%B0%8F%E6%A8%BD&travelmode=walking>
-[route-11]: <https://www.google.com/maps/dir/?api=1&origin=%E6%97%A7%E6%89%8B%E5%AE%AE%E7%B7%9A%E8%B7%A1+%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A+%E5%B0%8F%E6%A8%BD&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
-[route-12]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B+%E5%B0%8F%E6%A8%BD%E5%B8%82&destination=%E9%BE%8D%E5%AE%AE%E6%A9%8B+%E5%B0%8F%E6%A8%BD%E5%B8%82+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
-[route-13]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B+%E5%B0%8F%E6%A8%BD%E5%B8%82&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85&travelmode=walking>
-[route-14]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit>
-[route-15]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=JR%E3%82%BF%E3%83%AF%E3%83%BC%E5%B1%95%E6%9C%9B%E5%AE%A4+%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%88+%E6%9C%AD%E5%B9%8C&travelmode=walking>
+[op]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>
+[hill]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85%20%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E8%88%B9%E8%A6%8B%E5%9D%82%20%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
+[oc]: <https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>
+[market]: <https://www.google.com/maps/dir/?api=1&origin=%E8%88%B9%E8%A6%8B%E5%9D%82%20%E5%B0%8F%E6%A8%BD%E5%B8%82&destination=%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4%20%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
+[pin-l]: <https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
+[diner]: <https://www.google.com/maps/dir/?api=1&origin=%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4%20%E5%B0%8F%E6%A8%BD%E5%B8%82&destination=%E3%83%AA%E3%82%A2%E3%83%AB%E6%BC%81%E5%B8%AB%E9%85%92%E5%A0%B4%20%E3%81%AA%E3%82%8A%E3%81%9F%E3%82%93%E3%81%A8%E3%81%93%20%E5%B0%8F%E6%A8%BD%E5%B8%82%E7%A8%B2%E7%A9%822%E4%B8%81%E7%9B%AE16-9&travelmode=walking>
+[pin-na]: <https://www.google.com/maps/dir/?api=1&destination=%E3%83%AA%E3%82%A2%E3%83%AB%E6%BC%81%E5%B8%AB%E9%85%92%E5%A0%B4+%E3%81%AA%E3%82%8A%E3%81%9F%E3%82%93%E3%81%A8%E3%81%93+%E5%B0%8F%E6%A8%BD%E5%B8%82%E7%A8%B2%E7%A9%822%E4%B8%81%E7%9B%AE16-9&travelmode=walking>
+[nar]: <https://otaru.mypl.net/shop/00000389954/menu>
+[queue]: <https://otaru-takinami.com/fr/16>
+[lunch]: <https://otaru-takinami.com/fr/5>
+[nt]: <https://www.google.com/maps/dir/?api=1&destination=%E6%97%A7%E6%89%8B%E5%AE%AE%E7%B7%9A%E8%B7%A1%E5%9C%B0+%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A+%E5%B0%8F%E6%A8%BD%E5%B8%82+%E8%89%B2%E5%86%85&travelmode=walking&origin=%E3%83%AA%E3%82%A2%E3%83%AB%E6%BC%81%E5%B8%AB%E9%85%92%E5%A0%B4+%E3%81%AA%E3%82%8A%E3%81%9F%E3%82%93%E3%81%A8%E3%81%93+%E5%B0%8F%E6%A8%BD%E5%B8%82%E7%A8%B2%E7%A9%822%E4%B8%81%E7%9B%AE16-9>
+[lt]: <https://www.google.com/maps/dir/?api=1&destination=%E6%97%A7%E6%89%8B%E5%AE%AE%E7%B7%9A%E8%B7%A1%E5%9C%B0+%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A+%E5%B0%8F%E6%A8%BD%E5%B8%82+%E8%89%B2%E5%86%85&travelmode=walking&origin=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B+%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82+%E5%B0%8F%E6%A8%BD%E5%B8%82+%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4>
+[pin-tr]: <https://www.google.com/maps/dir/?api=1&destination=%E6%97%A7%E6%89%8B%E5%AE%AE%E7%B7%9A%E8%B7%A1%E5%9C%B0+%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A+%E5%B0%8F%E6%A8%BD%E5%B8%82+%E8%89%B2%E5%86%85&travelmode=walking>
+[terminal]: <https://www.google.com/maps/dir/?api=1&origin=%E6%97%A7%E6%89%8B%E5%AE%AE%E7%B7%9A%E8%B7%A1%E5%9C%B0%20%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A%20%E5%B0%8F%E6%A8%BD%E5%B8%82%20%E8%89%B2%E5%86%85&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9%20%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&travelmode=walking>
+[live]: <https://tenguyama.ckk.chuo-bus.co.jp/>
+[bz]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0&travelmode=walking&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB>
+[bm]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit&origin=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB>
+[tripup]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604618&datetime=2027-01-02T13:30:00&node=00300075&operation=82ac001b&stop-no=1>
+[park]: <https://tenguyama.ckk.chuo-bus.co.jp/winter/>
+[hours]: <https://tenguyama.ckk.chuo-bus.co.jp/hours-and-fees/>
+[mask]: <https://tenguyama.ckk.chuo-bus.co.jp/sacred/>
+[mh]: <https://www.google.com/maps/dir/?api=1&destination=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=transit&origin=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85>
+[tripdown]: <https://transfer.navitime.biz/chuo-bus/pc/diagram/BusRouteTimetable?course=0005604619&datetime=2027-01-02T16:07:00&node=00300239&operation=805c0049&stop-no=1>
+[bc]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking&origin=%E6%9C%AC%E5%B1%80%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82>
+[ac]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92>
+[blue]: <https://otaru.gr.jp/citizen/winter-bluecanal-2026>
+[co]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B>
+[jota]: <https://www3.jrhokkaido.co.jp/webunkou/timetable.html?id=076>
+[os]: <https://www.google.com/maps/dir/?api=1&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=transit&origin=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93>
+[ms]: <https://www.google.com/maps/dir/?api=1&destination=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%A7%85+%E5%8D%97%E5%8C%97%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%96%B6%E5%9C%B0%E4%B8%8B%E9%89%84&travelmode=walking&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8D%97%E5%8F%A3>
 [route-16]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8D%97%E5%8F%A3&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>
-[from-1]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85&travelmode=transit>
-[from-2]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E8%88%B9%E8%A6%8B%E5%9D%82+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=transit>
-[from-3]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8&travelmode=transit>
-[from-4]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+%E6%9C%AC%E9%A4%A8&travelmode=transit>
-[from-5]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit>
-[from-6]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=transit>
-[info-1]: <https://otaru-aq.jp/choineta/news/news-36909>
-[info-2]: <https://otaru-aq.jp/guide/bus>
-[info-3]: <https://tenguyama.ckk.chuo-bus.co.jp/hours-and-fees/>
-[info-4]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E5%A4%A9%E7%8B%97%E5%B1%B1&displist=20261211_1_P129920_%E5%A4%A9%E7%8B%97%E5%B1%B1.pdf&hdnki=20261211>
-[info-5]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D&displist=20261211_1_%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D.pdf&hdnki=20261211#page=14>
-[info-6]: <https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D&displist=20261211_1_%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D.pdf&hdnki=20261211#page=15>
-[info-7]: <https://tenguyama.ckk.chuo-bus.co.jp/access/>
-[info-8]: <https://jrhokkaidonorikae.com/vtime/vtime.php?s=2821&d=20270102>
-[info-9]: <https://jrhokkaidonorikae.com/vtime/vtime.php?s=2820&d=20270102>
-[info-10]: <https://www.otaru-orgel.co.jp/information/21997.html>
-[info-11]: <https://kitaichiglass.co.jp/nenmatsunenshi2026_2027/>
-[info-12]: <https://otaru-sakaimachi.com/new-year-hours-2026-2027/>
-[info-13]: <https://otaru.gr.jp/citizen/winter-bluecanal-2026>
-[info-14]: <https://tenguyama.ckk.chuo-bus.co.jp/>
-[gsi]: <https://maps.gsi.go.jp/development/ichiran.html>
-[photo-1]: <https://travel.interpark.com/tna/products/d57ec25e-b9c4-4f59-9c3f-7c6464441f75>
-[photo-2]: <https://tabiiro.jp/kankou/article/fuyunootarukankou-keshiki/>
-[photo-3]: <https://mirai-note.jp/pickup/man-made/night-view-love>
-[photo-4]: <https://www.gltjp.com/en/article/item/11716/>
-[photo-5]: <https://www.visit-hokkaido.jp/spot/detail_10037.html>
-[photo-6]: <https://www.klook.com/zh-TW/blog/otaru-travel/>
-[photo-7]: <https://www.sapporo.travel/sightseeing.photolibrary/area/area01/10081/>
-[photo-8]: <https://maidreamin.com/shop/detail.html?id=27>
-
-[sam]: <https://www.samurai-curry.com/shop_apia/>
-[ret]: <https://jrhokkaidonorikae.com/vtime/vtime.php?s=2820&d=20270102>
+[susu]: <https://www.google.com/maps/dir/?api=1&destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82&travelmode=transit&origin=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%A7%85+%E5%8D%97%E5%8C%97%E7%B7%9A+%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%96%B6%E5%9C%B0%E4%B8%8B%E9%89%84>
+[dj]: <https://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97&travelmode=walking&origin=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82>
+[go-lamb]: <https://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%976%E6%9D%A1%E8%A5%BF6%E4%B8%81%E7%9B%AE6-15&travelmode=walking>
+[lamb-hours]: <https://miyoshino-sapporo.jp/hanajiri-jingisukan/image/hanajiri_2026_12-2027_1.pdf>
+[lamb-info]: <https://miyoshino-sapporo.jp/hanajiri-jingisukan/>
+[jb]: <https://www.google.com/maps/dir/?api=1&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2&travelmode=walking&origin=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97>
+[jt]: <https://www.google.com/maps/dir/?api=1&destination=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93+%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97&travelmode=walking&origin=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97>
 [maid]: <https://maidreamin.com/shop/detail.html?id=27>
 [book]: <https://leo.tottokun.com/ownedmedia/ownedmedia_immediately_s/CKL0YjSrg4kU3Jp>
-[to-maid]: <https://www.google.com/maps/dir/?api=1&origin=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&destination=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE10-2+%E6%B8%85%E6%B0%B4%E3%83%93%E3%83%AB6F&travelmode=transit>
 [from-maid]: <https://www.google.com/maps/dir/?api=1&origin=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE10-2+%E6%B8%85%E6%B0%B4%E3%83%93%E3%83%AB6F&destination=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&travelmode=walking>
-[direct-maid]: <https://www.google.com/maps/dir/?api=1&origin=%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3R%26B%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C%E5%8C%973%E8%A5%BF2+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE1-30&destination=%E3%82%81%E3%81%84%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93%E6%9C%AD%E5%B9%8C%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE10-2+%E6%B8%85%E6%B0%B4%E3%83%93%E3%83%AB6F&travelmode=walking>
-[no-mountain]: <https://www.google.com/maps/dir/?api=1&origin=%E5%B0%8F%E6%A8%BD%E5%AF%BF%E5%8F%B8%E5%B1%8B%E9%80%9A%E3%82%8A&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+%E6%9C%AC%E9%A4%A8&travelmode=walking>
-[t38]: <https://www.jr-tower.com/t38/index.html>
-[aq-ticket]: <https://otaru-aq.jp/choineta/news/news-24168>
-[food]: <https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B+%E5%91%A8%E8%BE%BA+%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3>
-[winter-road]: <https://www.city.otaru.lg.jp/docs/2026102900022/>
-[canal-north]: <https://otaru.gr.jp/project/otaru-harutabi-unga>
-[reserve-taxi]: <https://app.nearme.jp/town-shuttle/hokkaido/>
+[look]: <https://www.google.com/maps/search/?api=1&query=%E7%A5%9D%E6%B4%A5%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E5%B0%8F%E6%A8%BD>
+[info-2]: <https://otaru-aq.jp/guide/bus>
+[lookinfo]: <https://www.city.otaru.lg.jp/docs/2021050700045/>
+[aqua]: <https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8%20%E5%B0%8F%E6%A8%BD%E5%B8%82%E7%A5%9D%E6%B4%A53%E4%B8%81%E7%9B%AE303>
+[aqhours]: <https://otaru-aq.jp/choineta/news/news-36909>
+[weather]: <https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120300&lang=ja>
+[road]: <https://www.city.otaru.lg.jp/docs/2026102900022/>
+[music]: <https://www.otaru-orgel.co.jp/antique-orgel>
+[za]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking&origin=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0>
+[ic]: <https://www.chuo-bus.co.jp/information/images/1403240949.pdf>
+[bus]: <https://www.chuo-bus.co.jp/support/stop/>
+[nybus]: <https://www.chuo-bus.co.jp/feature/nenmatsu_nenshi_2026/pdf/otaru.pdf>
+[gsi]: <https://maps.gsi.go.jp/#14/43.1975/140.9998/>
+[scene-0]: <https://www.jrhokkaido.co.jp/airport/index.html>
+[scene-1]: <https://seaside-station.com/station/asari/>
+[scene-2]: <https://travel.interpark.com/tna/products/d57ec25e-b9c4-4f59-9c3f-7c6464441f75>
+[scene-3]: <https://otaru-takinami.com/fr/5>
+[scene-4]: <https://otaru.mypl.net/shop/00000389954/menu>
+[scene-5]: <https://otaru.mypl.net/shop/00000389954/menu>
+[scene-6]: <https://otaru.gr.jp/otaru-photo/2023/09/5370/>
+[scene-7]: <https://tenguyama.ckk.chuo-bus.co.jp/winter/>
+[scene-8]: <https://tenguyama.ckk.chuo-bus.co.jp/ropeway/>
+[scene-9]: <https://tenguyama.ckk.chuo-bus.co.jp/sacred/>
+[scene-10]: <https://tenguyama.ckk.chuo-bus.co.jp/sacred/>
+[scene-11]: <https://www.otaru-orgel.co.jp/antique-orgel>
+[scene-12]: <https://www.klook.com/zh-TW/blog/otaru-travel/>
+[scene-13]: <https://miyoshino-sapporo.jp/hanajiri-jingisukan/>
+[scene-14]: <https://maidreamin.com/shop/detail.html?id=27>
+[pin-o]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
+[pin-b]: <https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9+%E5%B0%8F%E6%A8%BD%E9%A7%85%E5%89%8D%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&travelmode=walking>
+[pin-m]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85&travelmode=transit>
+[pin-j]: <https://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E5%B0%BB%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE6%E6%9D%A1%E5%BA%97&travelmode=walking>
+[pin-z]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%822%E5%8F%B7%E9%A4%A8+%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0&travelmode=walking>
+[pin-a]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92&travelmode=walking>
+[pin-c]: <https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E4%B8%AD%E5%A4%AE%E6%A9%8B&travelmode=walking>
+[pin-hill]: <https://www.google.com/maps/dir/?api=1&destination=%E8%88%B9%E8%A6%8B%E5%9D%82+%E5%B0%8F%E6%A8%BD%E5%B8%82&travelmode=walking>
+[pin-s]: <https://www.google.com/maps/dir/?api=1&destination=JR%E6%9C%AD%E5%B9%8C%E9%A7%85+%E5%8C%97%E6%B5%B7%E9%81%93&travelmode=walking>
+[jr]: <https://www3.jrhokkaido.co.jp/webunkou/senku.html?id=07>
+[coast-rail]: <https://www3.jrhokkaido.co.jp/webunkou/area_spo.html>
+[maplink]: <https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E9%A7%85%20%E5%8C%97%E6%B5%B7%E9%81%93>
